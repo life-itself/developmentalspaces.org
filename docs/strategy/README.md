@@ -15,7 +15,7 @@ The durable strategy record for this site, migrated from the private `devspaces-
 | [brief.md](brief.md) | One-page brief: mission, positioning line, audiences and job stories per stream, voice and register, brand elements, platform decisions. | `BRIEF.md` draft v1, 11 Jul 2026 | Mission, audiences, voice in force. Name, tagline and design superseded (banner at the top says how). |
 | [sitemap.md](sitemap.md) | Target sitemap, redirect map, draft theory-of-change statement for the home page. | `sitemap.md` draft v1, 11 Jul 2026 | The IA principle is in force. The tree is the July plan; the banner lists what differs on the live site. |
 | [../branding/brand-narrative.md](../branding/brand-narrative.md) | Posture, audience hierarchy, ambition, values, voice by stream. | Migrated 18 to 19 Sep 2026 | Ratified 12 Jul 2026, revised since. |
-| [../branding/naming.md](../branding/naming.md) | Developmental Spaces everywhere. | Decided 7 Dec 2026 || Decided; review on or after 2027-03-19 (bead `coco-lxb.10`). |
+| [../branding/naming.md](../branding/naming.md) | Developmental Spaces everywhere. | Decided 7 Dec 2026 | Decided. |
 | [../branding/design-direction.md](../branding/design-direction.md) | Design direction E, watercolour, and the identity history. | Decided 18 Sep 2026 | Decided. |
 
 ## Decisions: locked and open (2026-09-19)
