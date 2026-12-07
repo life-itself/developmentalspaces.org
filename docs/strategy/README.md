@@ -15,7 +15,7 @@ The durable strategy record for this site, migrated from the private `devspaces-
 | [brief.md](brief.md) | One-page brief: mission, positioning line, audiences and job stories per stream, voice and register, brand elements, platform decisions. | `BRIEF.md` draft v1, 11 Jul 2026 | Mission, audiences, voice in force. Name, tagline and design superseded (banner at the top says how). |
 | [sitemap.md](sitemap.md) | Target sitemap, redirect map, draft theory-of-change statement for the home page. | `sitemap.md` draft v1, 11 Jul 2026 | The IA principle is in force. The tree is the July plan; the banner lists what differs on the live site. |
 | [../branding/brand-narrative.md](../branding/brand-narrative.md) | Posture, audience hierarchy, ambition, values, voice by stream. | Migrated 18 to 19 Sep 2026 | Ratified 12 Jul 2026, revised since. |
-| [../branding/naming.md](../branding/naming.md) | Conscious Communities (public name) and Developmental Spaces (concept). | Decided 18 Sep 2026 | Decided; review on or after 2027-03-19 (bead `coco-lxb.10`). |
+| [../branding/naming.md](../branding/naming.md) | Developmental Spaces everywhere. | Decided 7 Dec 2026 || Decided; review on or after 2027-03-19 (bead `coco-lxb.10`). |
 | [../branding/design-direction.md](../branding/design-direction.md) | Design direction E, watercolour, and the identity history. | Decided 18 Sep 2026 | Decided. |
 
 ## Decisions: locked and open (2026-09-19)
@@ -28,7 +28,7 @@ The durable strategy record for this site, migrated from the private `devspaces-
 | Front door is for people exploring conscious communities; wide door, strong spine | Ratified 12 Jul 2026 | ../branding/brand-narrative.md |
 | One Substack, tealestate merged as a Fund section | Done (11 to 12 Jul 2026) | brief.md |
 | Courses are web-canonical with an optional email drip | Done (27 lessons live; mailer live 12 Jul 2026) | brief.md |
-| Public name Conscious Communities; Developmental Spaces for concept, paper, manifesto, network | Decided 18 Sep 2026, supersedes 11 Jul | ../branding/naming.md |
+| One name, Developmental Spaces, for the site, concept, paper, manifesto and network | Decided 7 Dec 2026, supersedes 18 Sep | ../branding/naming.md |
 | Tagline and hero copy | **Open.** Ratified 12 Jul, changed Aug to Sep, now a pending human copy pass | bead `coco-jhk` |
 | Design direction | E, watercolour, decided 18 Sep 2026; supersedes "warm monastic" | ../branding/design-direction.md |
 | Voice: plain and warm on Home and Learn, institutional on Build, sober on Fund | Locked | brief.md |
