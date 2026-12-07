@@ -1,5 +1,5 @@
 /* ============================================================
-   Conscious Communities — site theme, direction E "watercolour"
+   Developmental Spaces — site theme, direction E "watercolour"
    Decision: docs/branding/design-direction.md §7 (2026-09-18)
    Page near-white · ink · one flat yellow · PT Serif set tight ·
    Source Sans 3 for wayfinding · watercolour illustration, no photos
@@ -160,8 +160,14 @@ body { line-height: 1.5; -webkit-font-smoothing: antialiased; }
 .cc-form input[type=email] { flex: 1; min-width: 14rem; padding: .75rem 1rem; background: #fff; border: 1px solid var(--cc-rule-strong); font-family: var(--font-sans); font-size: 1.05rem; color: var(--cc-ink); }
 .cc-form input[type=email]:focus { outline: 3px solid var(--cc-yellow); outline-offset: 1px; }
 .cc-form button { border: 0; cursor: pointer; font-family: var(--font-sans); font-size: 1rem; }
-.cc-company { font-family: var(--font-sans); color: var(--cc-mute); font-size: 1rem; display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; align-items: baseline; margin-top: .5rem; }
-.cc-company b { font-weight: 600; color: var(--cc-ink); }
+/* phones have no keyboard shortcut, and the room is needed for the site name and menu button */
+@media (max-width: 640px) { .site-navbar .search-shortcut-hint { display: none; } .site-navbar-search-container { min-width: 0; } }
+
+.cc-partners { padding-top: 2.5rem; }
+.cc-partners .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem 2.5rem; margin-top: 1rem; }
+.cc-partners .row img { height: var(--h, 2.5rem); width: auto; margin: 0; opacity: .75; }
+.cc-partners .row span { font-family: var(--font-sans); font-size: 1.25rem; color: var(--cc-ink); opacity: .75; }
+@media (max-width: 640px) { .cc-partners .row { justify-content: flex-start; } .cc-partners .row img { height: calc(var(--h, 2.5rem) * .75); } }
 
 .cc-foot { font-family: var(--font-sans); font-size: .9rem; color: var(--cc-mute); display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-block: 2rem; border-top: 1px solid var(--cc-rule); }
 .cc-foot b { font-family: var(--font-heading); color: var(--cc-ink); font-size: 1.1rem; font-weight: 400; letter-spacing: -.02em; }

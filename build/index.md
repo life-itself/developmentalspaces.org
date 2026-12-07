@@ -71,7 +71,7 @@ image: "https://screenshotit.app/https://developmentalspaces.org/build@social"
 </section>
 
 <footer class="cc-wrap cc-foot">
-  <div><b>Conscious Communities</b><br/>Developmental spaces where people grow.</div>
+  <div><b>Developmental Spaces</b><br/>Places where people grow.</div>
   <div>Building something? We'd love to hear: developmentalspaces [at] lifeitself [dot] org</div>
 </footer>
 

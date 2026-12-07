@@ -11,7 +11,7 @@ Internal working docs for the identity of this site and initiative. This folder 
 
 | File | What it holds |
 |---|---|
-| [naming.md](naming.md) | The naming decision: Conscious Communities (public name) and Developmental Spaces (concept, paper, network). Evidence, rules of use, open items. |
+| [naming.md](naming.md) | The naming decision: Developmental Spaces everywhere (since 7 Dec 2026), and the superseded September record. |
 | [brand-narrative.md](brand-narrative.md) | The brand narrative: posture, audience hierarchy, ambition, what we do, what makes us different, values, personality, voice by stream. |
 | [design-direction.md](design-direction.md) | Aesthetic direction: the July 2026 decision, what on the old site read as generic AI output, what to keep, the redesign plan, and the identity brief (§6). |
 | [moodboard.md](moodboard.md) | References and anti-references with screenshots in `moodboard/`, and what the board says. |
@@ -19,7 +19,9 @@ Internal working docs for the identity of this site and initiative. This folder 
 | [og-card.html](og-card.html) | Source of `assets/og-card.jpg`, the social share card (stand-in from the home hero painting; per-page cards are bead `coco-lxb.12`). |
 | [mockups/](mockups/) | Source of the three home page mockups in direction E. Durable copy of the Claude artifact. |
 
-## Current state (2026-09-19)
+## Current state
+
+**7 Dec 2026:** the site is called Developmental Spaces again, the headline is "Places where people grow", the partner logos are back under the home page hero, and the mark is redrawn from Sylvie's spiral. The notes below are from 2026-09-19; the design direction in them still holds.
 
 **Live.** The Conscious Communities rename and the direction E (watercolour) redesign went live on 2026-09-19 (merge `2f80f16` on `main`). Redesigned: home, Learn, Build, Fund, Find, About, whitepaper and manifesto openers, the catalogue at the top of /what, course signup forms. The changelog entry is `../../changelog/2026-09-19-conscious-communities-redesign.md`.
 
@@ -48,6 +50,7 @@ Privacy note: `docs/` is excluded from the published site but visible on the pub
 
 | Date | Decision | Where |
 |---|---|---|
+| 7 Dec 2026 | **Masthead back to Developmental Spaces**, headline "Places where people grow", partner logos back under the hero, spiral mark redrawn from Sylvie's drawing. Supersedes the 18 Sep naming decision. | [naming.md](naming.md) |
 | Sep 2025 | Dual naming strategy first written down: an accessible public name (e.g. Conscious Communities) and a rigorous internal name (Developmental Spaces), following the Fundamental Wellbeing / PNSE and Second Renaissance / Pragmatic Utopianism pattern. Site framed as a minimalist landing page. | Google Doc "Branding, Ownership & Naming" (DS README) |
 | Feb 2026 | Consolidate consciouscoliving.org, tealestate.net and developmentalspaces.org into one home. Community consultation on WhatsApp unanimously positive. Developmental Spaces chosen as canonical home in a ChatGPT strategy thread; "Conscious Communities" as masthead with DS tagline was floated there as a "third path" but not taken. | `../devspaces-consolidation/ref/` |
 | 11–12 Jul 2026 | Brand narrative ratified: posture B (publishing home), primary audience = people exploring conscious community living, wide-door / strong-spine doctrine. Name: Developmental Spaces. Tagline: "Designing Conscious Communities Where People Grow". Aesthetic: "warm monastic". | `../devspaces-consolidation/brand-narrative.md` (now migrated here) |

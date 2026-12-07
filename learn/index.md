@@ -78,7 +78,7 @@ image: "https://screenshotit.app/https://developmentalspaces.org/learn@social"
 </section>
 
 <footer class="cc-wrap cc-foot">
-  <div><b>Conscious Communities</b><br/>Developmental spaces where people grow.</div>
+  <div><b>Developmental Spaces</b><br/>Places where people grow.</div>
   <div>These courses and materials were created by Life Itself, previously at consciouscoliving.org.</div>
 </footer>
 

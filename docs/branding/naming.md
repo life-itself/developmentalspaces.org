@@ -1,10 +1,28 @@
 ---
-title: Naming decision — Conscious Communities / Developmental Spaces
+title: Naming decision — Developmental Spaces
 created: 2026-09-18
-status: DECIDED 2026-09-18 — supersedes the July 2026 naming decision
+updated: 2026-12-07
+status: DECIDED 2026-12-07 — Developmental Spaces everywhere; supersedes the September 2026 decision
 ---
 
-# Naming: Conscious Communities and Developmental Spaces
+# Naming: Developmental Spaces
+
+## The decision in force (7 Dec 2026)
+
+**Developmental Spaces** is the one name: site, masthead, concept, whitepaper, manifesto, network, domain, newsletter. Headline and tagline: **Places where people grow.** No subtitle; the opening paragraph introduces the term in bold. "Conscious communities", lowercase, stays in use for places where people live together (Learn, Fund). The mark is a redrawing of Sylvie's pencil spiral (sources: `ds-spiral.svg`, `ds-favicon.svg`).
+
+Why Rufus reversed the September decision:
+
+1. **Scope.** Valerie's point: developmental spaces covers schools and training programmes, while conscious communities sounds like intentional communities. Of the 28 exemplars on the site, 7 are residential communities and 2 are monasteries; the other 19 are schools and youth programmes (11), retreat or education centres (4) and training programmes (4).
+2. **One name instead of two.** The subtitle "the home of developmental spaces" read oddly because it was joining two names.
+3. **The headline carries the warmth.** "Places where people grow" answers the complaint that the name is cold on first contact.
+4. **Cheap now.** The rename had not been rolled out beyond the site.
+
+Known cost: all three courses and the Fund stream are about living together, and that audience is the primary one. Rufus chose not to test the two versions with readers first.
+
+Everything below is the September 2026 record, kept for its reasoning. It is no longer in force.
+
+# September 2026 record (superseded)
 
 ## The decision
 

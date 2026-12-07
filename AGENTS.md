@@ -6,7 +6,7 @@ Orientation for AI coding agents working in this repo. `CLAUDE.md` is a symlink 
 
 The source of https://developmentalspaces.org, published with Flowershow from the `main` branch on GitHub. A push to `main` deploys to production in about a minute, so work on a branch and preview first.
 
-The public name of the site is **Conscious Communities** (renamed 2026-09-19). **Developmental Spaces** is the name of the concept, the whitepaper, the manifesto and the network. The domain did not change. The reasoning is in `docs/branding/naming.md`.
+The public name of the site is **Developmental Spaces**, the same as the concept, the whitepaper, the manifesto, the network and the domain. It was called Conscious Communities from 2026-09-19 to 2026-12-07; "conscious communities" in lowercase is still fine for places where people live together. The reasoning is in `docs/branding/naming.md`.
 
 The site has three streams (Learn, Build, Fund) plus Find and About. Content is markdown. The designed pages (`index.md`, `about.md`, `learn/index.md`, `build/index.md`, `fund/index.md`, `find/index.md`) are hand-written HTML inside markdown, styled by `custom.css`.
 

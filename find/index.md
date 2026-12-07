@@ -32,7 +32,7 @@ image: "https://screenshotit.app/https://developmentalspaces.org/find@social"
 </section>
 
 <footer class="cc-wrap cc-foot">
-  <div><b>Conscious Communities</b><br/>Developmental spaces where people grow.</div>
+  <div><b>Developmental Spaces</b><br/>Places where people grow.</div>
   <div>An initiative of Life Itself and friends.</div>
 </footer>
 

@@ -1,6 +1,6 @@
 {
-  "title": "Conscious Communities",
-  "favicon": "/assets/cc-favicon.png",
+  "title": "Developmental Spaces",
+  "favicon": "/assets/ds-favicon.png",
   "image": "/assets/og-card.jpg",
   "author": "Life Itself, Commonweal, Ekskaret",
   "authorLogo": "https://lifeitself.org/assets/site/life-itself-logo.svg",
@@ -18,8 +18,8 @@
     "CLAUDE.md"
   ],
   "nav": {
-    "logo": "/assets/cc-spiral.png",
-    "title": "Conscious Communities",
+    "logo": "/assets/ds-spiral.png",
+    "title": "Developmental Spaces",
     "links": [
       {
         "href": "/learn",
@@ -55,7 +55,7 @@
       }
     ]
   },
-  "head": "<script type=\"application/ld+json\">[{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Conscious Communities\",\"alternateName\":\"Developmental Spaces\",\"url\":\"https://developmentalspaces.org\",\"logo\":\"https://developmentalspaces.org/assets/cc-favicon.png\",\"parentOrganization\":{\"@type\":\"Organization\",\"name\":\"Life Itself\",\"url\":\"https://lifeitself.org\"}},{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Conscious Communities\",\"url\":\"https://developmentalspaces.org\"}]</script>",
+  "head": "<script type=\"application/ld+json\">[{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Developmental Spaces\",\"url\":\"https://developmentalspaces.org\",\"logo\":\"https://developmentalspaces.org/assets/ds-favicon.png\",\"parentOrganization\":{\"@type\":\"Organization\",\"name\":\"Life Itself\",\"url\":\"https://lifeitself.org\"}},{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Developmental Spaces\",\"url\":\"https://developmentalspaces.org\"}]</script>",
   "sidebar": {
     "paths": [
       "/wiki"

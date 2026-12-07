@@ -1,7 +1,7 @@
 ---
 layout: plain
-title: Conscious Communities
-description: "Developmental spaces where people grow. The home for people exploring, building and funding conscious communities."
+title: Developmental Spaces
+description: "Places where people grow: co-living houses, schools, training programmes, retreat centres and new kinds of monastery. Learn about them, build one, or help fund one."
 showToc: false
 showSidebar: false
 ---
@@ -12,14 +12,26 @@ showSidebar: false
 <section class="cc-wrap hero">
   <div>
     <span class="cc-yb"></span>
-    <h1 class="cc-display cc-h1">Communities<br/>where people<br/><em>grow.</em></h1>
-    <p class="cc-sub">the home of developmental spaces</p>
+    <h1 class="cc-display cc-h1">Places<br/>where people<br/><em>grow.</em></h1>
     <div class="cc-col" style="margin-top:1.5rem">
-      <p>Some communities exist so that the people in them can grow: co-living houses, retreat centres, schools, new kinds of monastery. We call them developmental spaces. This is the place to learn about them, build one, or help fund one.</p>
+      <p>Some places exist so that the people in them can grow: co-living houses, schools, training programmes, retreat centres, new kinds of monastery. We call them <strong>developmental spaces</strong>. This site is where to learn about them, build one, or help fund one.</p>
     </div>
     <div class="cc-btns"><a class="cc-btn" href="/learn">Start with a free course</a><a class="cc-lnk" href="/paper">Read the whitepaper</a></div>
   </div>
   <figure style="--ar:0.867"><img class="cc-paint" src="/assets/illustrations/road.webp" style="aspect-ratio:954/1100" fetchpriority="high" decoding="async" alt="Watercolour of a yellow road winding from fields through a town to a kitchen and a bowl" /></figure>
+</section>
+
+<!-- partners: the organisations behind the work -->
+<section class="cc-wrap cc-partners">
+  <p class="cc-cap">In good company</p>
+  <div class="row">
+    <img src="/assets/logos/life-itself-logo-bw.png" style="aspect-ratio:602/196;--h:2.6rem" decoding="async" alt="Life Itself" />
+    <img src="/assets/logos/commonweal-bw.png" style="aspect-ratio:1435/1041;--h:4rem" decoding="async" alt="Commonweal" />
+    <img src="/assets/logos/ekskaret-bw.png" style="aspect-ratio:2500/441;--h:1.9rem" decoding="async" alt="Ekskäret" />
+    <img src="/assets/logos/springboard-bw.png" style="aspect-ratio:2500/702;--h:2.6rem" decoding="async" alt="Springboard" />
+    <img src="/assets/logos/lione-bw.png" style="aspect-ratio:600/138;--h:1.9rem" decoding="async" alt="LIONE" />
+    <span>Fetzer</span>
+  </div>
 </section>
 
 <!-- three ways in -->
@@ -61,7 +73,7 @@ showSidebar: false
   </div>
 </section>
 
-<!-- newsletter and company -->
+<!-- newsletter -->
 <section class="cc-wrap" style="padding-bottom:3rem">
   <div class="cc-rule"></div>
   <div class="news" style="padding-top:2.5rem">
@@ -74,15 +86,11 @@ showSidebar: false
         <button type="submit" class="cc-btn">Subscribe</button>
       </form>
     </div>
-    <div>
-      <p class="cc-cap">In good company</p>
-      <div class="cc-company"><b>Life Itself</b><span>Commonweal</span><span>Ekskäret</span><span>Springboard</span><span>Fetzer</span><span>LIONE</span></div>
-    </div>
   </div>
 </section>
 
 <footer class="cc-wrap cc-foot">
-  <div><b>Conscious Communities</b><br/>Developmental spaces where people grow.</div>
+  <div><b>Developmental Spaces</b><br/>Places where people grow.</div>
   <div>An initiative of <a class="cc-lnk" href="https://lifeitself.org">Life Itself</a> and friends.<br/>Formerly consciouscoliving.org and tealestate.net.</div>
 </footer>
 

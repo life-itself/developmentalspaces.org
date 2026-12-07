@@ -7,6 +7,8 @@ status: RATIFIED 2026-07-12; naming section revised 2026-09-18 (see naming.md)
 
 # Brand narrative
 
+> **7 Dec 2026:** the site name is Developmental Spaces again ([naming.md](naming.md)). Where this document gives Conscious Communities as the public name or masthead, or puts partner logos mid or low on the page, it is superseded: the logos now sit directly under the home page hero.
+
 Migrated on 2026-09-18 from `../devspaces-consolidation/brand-narrative.md`, where it was ratified on 2026-07-12. Revised for the naming flip of 2026-09-18. The aesthetic section that used to live here is now [design-direction.md](design-direction.md). Uses the same format as the [2020–21 fund brand narrative](https://developmentalspaces.org/fund/archive/brand-narrative), which worked.
 
 ## Decision 1: Posture — how strong do we go?
