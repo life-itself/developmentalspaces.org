@@ -1,6 +1,6 @@
 {
   "title": "Developmental Spaces",
-  "favicon": "/assets/ds-favicon.png",
+  "favicon": "/assets/ds-icon.png",
   "image": "/assets/og-card.jpg",
   "author": "Life Itself, Commonweal, Ekskaret",
   "authorLogo": "https://lifeitself.org/assets/site/life-itself-logo.svg",
@@ -55,7 +55,7 @@
       }
     ]
   },
-  "head": "<script type=\"application/ld+json\">[{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Developmental Spaces\",\"url\":\"https://developmentalspaces.org\",\"logo\":\"https://developmentalspaces.org/assets/ds-favicon.png\",\"parentOrganization\":{\"@type\":\"Organization\",\"name\":\"Life Itself\",\"url\":\"https://lifeitself.org\"}},{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Developmental Spaces\",\"url\":\"https://developmentalspaces.org\"}]</script>",
+  "head": "<script type=\"application/ld+json\">[{\"@context\":\"https://schema.org\",\"@type\":\"Organization\",\"name\":\"Developmental Spaces\",\"url\":\"https://developmentalspaces.org\",\"logo\":\"https://developmentalspaces.org/assets/ds-icon.png\",\"parentOrganization\":{\"@type\":\"Organization\",\"name\":\"Life Itself\",\"url\":\"https://lifeitself.org\"}},{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Developmental Spaces\",\"url\":\"https://developmentalspaces.org\"}]</script>",
   "sidebar": {
     "paths": [
       "/wiki"

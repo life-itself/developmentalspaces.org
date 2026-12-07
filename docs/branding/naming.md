@@ -9,7 +9,7 @@ status: DECIDED 2026-12-07 — Developmental Spaces everywhere; supersedes the S
 
 ## The decision in force (7 Dec 2026)
 
-**Developmental Spaces** is the one name: site, masthead, concept, whitepaper, manifesto, network, domain, newsletter. Headline and tagline: **Places where people grow.** No subtitle; the opening paragraph introduces the term in bold. "Conscious communities", lowercase, stays in use for places where people live together (Learn, Fund). The mark is a redrawing of Sylvie's pencil spiral (sources: `ds-spiral.svg`, `ds-favicon.svg`).
+**Developmental Spaces** is the one name: site, masthead, concept, whitepaper, manifesto, network, domain, newsletter. Headline and tagline: **Places where people grow.** No subtitle; the opening paragraph introduces the term in bold. "Conscious communities", lowercase, stays in use for places where people live together (Learn, Fund). The mark is a redrawing of Sylvie's pencil spiral (sources: `ds-spiral.svg`, `ds-icon.svg`).
 
 Why Rufus reversed the September decision:
 
