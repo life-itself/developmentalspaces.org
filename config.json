@@ -60,5 +60,102 @@
     "paths": [
       "/wiki"
     ]
-  }
+  },
+  "redirects": [
+    {
+      "from": "/archipelago/places",
+      "to": "/archipelago#places",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/auroville",
+      "to": "/archipelago/auroville",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/borderland",
+      "to": "/archipelago/borderland",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/brave-earth",
+      "to": "/archipelago/brave-earth",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/casa-tilo",
+      "to": "/archipelago/casa-tilo",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/clear-sky-retreat-center",
+      "to": "/archipelago/clear-sky-retreat-center",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/emerge-lakefront",
+      "to": "/archipelago/emerge-lakefront",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/feytopia",
+      "to": "/archipelago/feytopia",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/future-thinkers-smart-village",
+      "to": "/archipelago/future-thinkers-smart-village",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/landwell",
+      "to": "/archipelago/landwell",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/life-itself-riverside-hub",
+      "to": "/archipelago/life-itself-riverside-hub",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/liminal-village",
+      "to": "/archipelago/liminal-village",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/monastic-academy",
+      "to": "/archipelago/monastic-academy",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/possibility-alliance",
+      "to": "/archipelago/possibility-alliance",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/realisation-festival",
+      "to": "/archipelago/realisation-festival",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/sky-meadow-retreat",
+      "to": "/archipelago/sky-meadow-retreat",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/tamera",
+      "to": "/archipelago/tamera",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/the-alembic",
+      "to": "/archipelago/the-alembic",
+      "permanent": true
+    },
+    {
+      "from": "/archipelago/places/traditional-dream-factory",
+      "to": "/archipelago/traditional-dream-factory",
+      "permanent": true
+    }
+  ]
 }

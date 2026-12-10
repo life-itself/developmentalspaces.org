@@ -17,6 +17,6 @@ image: "https://screenshotit.app/realisationfestival.com"
 - **Type:** Festival
 - **Website:** https://realisationfestival.com
 
-[← Back to all places](/archipelago/places)
+[← Back to all places](/archipelago#places)
 
 A festival in the UK exploring consciousness, practice, and cultural emergence.

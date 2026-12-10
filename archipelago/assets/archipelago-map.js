@@ -128,7 +128,7 @@ const archipelagoPassages = [
     const tooltipName = tooltip.querySelector('.place-name');
     const tooltipLocation = tooltip.querySelector('.place-location');
     archipelagoPlaces.forEach(function(place) {
-      var url = BASE + '/places/' + place.id;
+      var url = BASE + '/' + place.id;
       var a = svgEl('a', { href: url, target: '_top', class: 'island-group', 'aria-label': place.title + ', ' + place.location }, svg);
       var img = new Image();
       var node = svgEl('image', { href: BASE + '/assets/islands/' + place.shape + '.webp', x: place.x - place.w / 2, y: place.y - place.w / 2, width: place.w, height: place.w }, a);
@@ -204,7 +204,7 @@ const archipelagoPassages = [
     card.querySelector('.card-name').textContent = info.title;
     card.querySelector('.card-meta').textContent = [info.location, info.type, info.founded ? 'since ' + info.founded : ''].filter(Boolean).join(' · ');
     card.querySelector('.card-blurb').textContent = info.blurb;
-    card.querySelector('.card-more').href = BASE + '/places/' + place.id;
+    card.querySelector('.card-more').href = BASE + '/' + place.id;
     var site = card.querySelector('.card-site');
     if (info.website) { site.hidden = false; site.href = info.website; } else { site.hidden = true; }
     card.hidden = false;

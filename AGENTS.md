@@ -14,7 +14,7 @@ The site has three streams (Learn, Build, Fund) plus Find and About. Content is 
 
 ## Archipelago
 
-`/archipelago` is the Archipelago map and directory, moved here from archipelago.place on 2026-12-10. It keeps its own look (deep blue, Cormorant Garamond) on purpose. `archipelago/index.md` embeds `archipelago/map.html` in an iframe; the islands are in `archipelago/assets/archipelago-map.js`; one markdown file per place in `archipelago/places/`. To add or move a place read `docs/archipelago/adding-places.md`.
+`/archipelago` is the Archipelago map and directory, moved here from archipelago.place on 2026-12-10. It keeps its own look (deep blue, Cormorant Garamond) on purpose. `archipelago/index.md` embeds `archipelago/map.html` in an iframe; the islands are in `archipelago/assets/archipelago-map.js`; one markdown file per place directly in `archipelago/` (served at `/archipelago/<slug>`; the old `/archipelago/places/<slug>` addresses redirect via `config.json`). To add or move a place read `docs/archipelago/adding-places.md`.
 
 ## Read first
 

@@ -17,6 +17,6 @@ image: "https://screenshotit.app/www.theborderland.se"
 - **Type:** Festival
 - **Website:** https://www.theborderland.se/
 
-[← Back to all places](/archipelago/places)
+[← Back to all places](/archipelago#places)
 
 A participatory, co-created festival in Sweden.
