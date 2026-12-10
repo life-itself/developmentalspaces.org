@@ -6,6 +6,10 @@
   "authorLogo": "https://lifeitself.org/assets/site/life-itself-logo.svg",
   "authorUrl": "https://lifeitself.org/",
   "analytics": "G-CN5D9D57PC",
+  "umami": {
+    "websiteId": "e14d34d0-7623-47dd-998e-cbd793208ed7",
+    "src": "https://umami.lifeitself.org/script.js"
+  },
   "contentExclude": [
     "/docs",
     "/.beads",
