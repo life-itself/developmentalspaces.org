@@ -12,6 +12,10 @@ The public name of the site is **Developmental Spaces**, the same as the concept
 
 The site has three streams (Learn, Build, Fund) plus Find and About. Content is markdown. The designed pages (`index.md`, `about.md`, `learn/index.md`, `build/index.md`, `fund/index.md`, `find/index.md`) are hand-written HTML inside markdown, styled by `custom.css`.
 
+## Archipelago
+
+`/archipelago` is the Archipelago map and directory, moved here from archipelago.place on 2026-12-10. It keeps its own look (deep blue, Cormorant Garamond) on purpose. `archipelago/index.md` embeds `archipelago/map.html` in an iframe; the islands are in `archipelago/assets/archipelago-map.js`; one markdown file per place in `archipelago/places/`. To add or move a place read `docs/archipelago/adding-places.md`.
+
 ## Read first
 
 - `docs/branding/README.md`: index and decision log for the name, brand narrative and design. Start here. It also links the two Claude artifacts (mood board and home page mockups).

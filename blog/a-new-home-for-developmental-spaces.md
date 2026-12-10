@@ -39,7 +39,7 @@ There's also a bigger logic behind it. For more developmental spaces to exist in
 - [Conscious Coliving in Action](/learn/courses/conscious-coliving-in-action) -- practical steps towards joining or starting a space
 - [Transforming Conflict in Community](/learn/courses/transforming-conflict) -- for when living together gets real
 
-Plus a [curated reading list](/learn/reading) and pointers to [real places](https://archipelago.place). A fourth course on practice psychology is in preparation.
+Plus a [curated reading list](/learn/reading) and pointers to [real places](/archipelago). A fourth course on practice psychology is in preparation.
 
 ### Build -- spaces that grow people
 

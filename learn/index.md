@@ -67,7 +67,7 @@ image: "https://screenshotit.app/https://developmentalspaces.org/learn@social"
     <div>
       <span class="cc-yb" style="width:1.1rem;height:1.1rem;margin-bottom:.6rem"></span>
       <h3 class="cc-display cc-h3">Find real places</h3>
-      <div class="cc-col" style="margin-top:.6rem"><p>The Archipelago map: communities, retreat centres and living experiments where this culture is seeding. And our own list of <a class="cc-lnk" href="/examples">exemplary spaces</a>.</p><p><a class="cc-lnk" href="https://archipelago.place">Open the map</a></p></div>
+      <div class="cc-col" style="margin-top:.6rem"><p>The Archipelago map: communities, retreat centres and living experiments where this culture is seeding. And our own list of <a class="cc-lnk" href="/examples">exemplary spaces</a>.</p><p><a class="cc-lnk" href="/archipelago">Open the map</a></p></div>
     </div>
     <div>
       <span class="cc-yb" style="width:1.1rem;height:1.1rem;margin-bottom:.6rem"></span>

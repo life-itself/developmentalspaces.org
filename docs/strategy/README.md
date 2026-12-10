@@ -33,7 +33,7 @@ The durable strategy record for this site, migrated from the private `devspaces-
 | Design direction | E, watercolour, decided 18 Sep 2026; supersedes "warm monastic" | ../branding/design-direction.md |
 | Voice: plain and warm on Home and Learn, institutional on Build, sober on Fund | Locked | brief.md |
 | Redirect consciouscoliving.org to /learn and the consciouscommunities.net domain | **Open**, in beads | bead `coco-lxb.1` |
-| Archipelago (archipelago.place) stays separate and is cross-linked only | Deferred | motivation.md Q11 |
+| Archipelago (was archipelago.place) lives in this site at `/archipelago`, moved 2026-12-10 as-is; improvements tracked in beads | Decided | motivation.md Q11 |
 
 ## Migration review: what was compared, what was left out
 

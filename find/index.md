@@ -26,7 +26,7 @@ image: "https://screenshotit.app/https://developmentalspaces.org/find@social"
   <ul class="cc-list">
     <li><a href="/examples"><span class="k">Exemplars</span><div><div class="t">Existing spaces</div><div class="d">A partial list of communities and institutions already embodying developmental principles.</div></div></a></li>
     <li><a href="https://developmentalspaces.substack.com"><span class="k">Deal-flow</span><div><div class="t">Projects raising now</div><div class="d">Fundraising updates from communities and spaces seeking members and capital, via the newsletter's Teal Estate section.</div></div></a></li>
-    <li><a href="https://archipelago.place"><span class="k">Archipelago</span><div><div class="t">A directory of places</div><div class="d">Archipelago.place is a growing directory of intentional communities and regenerative places. Browse it directly.</div></div></a></li>
+    <li><a href="/archipelago"><span class="k">Archipelago</span><div><div class="t">A directory of places</div><div class="d">Archipelago is a growing map and directory of intentional communities and regenerative places.</div></div></a></li>
   </ul>
   <p class="cc-cap" style="margin-top:1.25rem">Know a space that should be listed? <a class="cc-lnk" href="/about">Get in touch</a>.</p>
 </section>
