@@ -109,9 +109,17 @@ To make more shapes, cut more specimens from other plates of Atkins's *Photograp
 
 Check the result at desktop width and at phone width (where the sea scrolls sideways) before publishing.
 
-## Step 3: Commit
+## Step 3: Rebuild the derived files
 
 ```bash
-git add archipelago/places/<slug>.md archipelago/places/index.md archipelago/assets/archipelago-map.js
+node docs/archipelago/build.js
+```
+
+This reads `archipelago/places/*.md` and writes three things: the details shown in the card that opens when an island is clicked (`assets/archipelago-data.js`), the grid of places on the main page (`index.md`), and the plain list (`places/index.md`). Do not edit those by hand. A place whose `type` contains "festival" goes under Gatherings and should not be given an island. Optional frontmatter `founded: 1995` shows as "since 1995".
+
+## Step 4: Commit
+
+```bash
+git add archipelago
 git commit -m "feat: add <Place Name> to directory and map"
 ```

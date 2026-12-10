@@ -107,6 +107,37 @@
     opacity: 0.7;
   }
 
+  .map-card {
+    position: fixed;
+    z-index: 900;
+    width: 290px;
+    background: #f5f0e8;
+    color: #2c3e50;
+    font-family: 'Cormorant Garamond', serif;
+    border-radius: 3px;
+    box-shadow: 0 12px 40px rgba(4, 22, 34, 0.5);
+    overflow: hidden;
+  }
+  .map-card[hidden] { display: none; }
+  .map-card .card-image { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; background: #14405c; }
+  .map-card .card-image[hidden] { display: none; }
+  .map-card .card-body { padding: 14px 18px 16px; }
+  .map-card .card-name { font-size: 24px; line-height: 1.15; color: #14405c; padding-right: 18px; }
+  .map-card .card-meta { font-style: italic; font-size: 15px; color: #5b6b78; margin-top: 3px; }
+  .map-card .card-blurb { font-size: 16.5px; line-height: 1.45; margin: 9px 0 0; }
+  .map-card .card-links { display: flex; gap: 20px; margin-top: 13px; font-size: 17px; }
+  .map-card .card-links a { color: #14405c; text-decoration: none; border-bottom: 1px solid rgba(20, 64, 92, 0.4); padding-bottom: 1px; }
+  .map-card .card-links a:hover { border-color: #14405c; }
+  .map-card .card-links a[hidden] { display: none; }
+  .map-card .card-close { position: absolute; top: 6px; right: 6px; width: 30px; height: 30px; border: 0; border-radius: 50%; background: rgba(245, 240, 232, 0.92); color: #14405c; font: 22px/1 'Cormorant Garamond', serif; cursor: pointer; }
+  @media (max-width: 560px) {
+    .map-card { left: 12px !important; right: 12px; top: auto !important; bottom: 12px; width: auto; display: flex; }
+    .map-card .card-image { width: 38%; aspect-ratio: auto; flex: none; }
+    .map-card .card-body { padding: 12px 14px 14px; }
+    .map-card .card-name { font-size: 21px; }
+    .map-card .card-blurb { font-size: 15.5px; }
+  }
+
   .map-grain-overlay {
     position: absolute;
     top: 0; left: 0;
@@ -146,7 +177,7 @@
     font-size: clamp(0.95rem, 1.8vw, 1.1rem);
     color: rgba(232, 224, 208, 0.65);
     margin: 0.5rem 0 0 0;
-    max-width: 20rem;
+    max-width: 30rem;
   }
 
   .map-scroll-hint {
@@ -191,7 +222,7 @@
   <div id="map-hero">
     <div class="map-title-overlay">
       <h1>Archipelago</h1>
-      <p>Mapping a regenerative, second renaissance culture</p>
+      <p>Mapping spaces of a regenerative, second renaissance culture</p>
     </div>
     <svg id="archipelago-map" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%;display:block;"></svg>
     <div class="map-grain-overlay"></div>
@@ -203,6 +234,21 @@
     <div class="place-location"></div>
   </div>
 
+  <div class="map-card" id="archipelago-card" role="dialog" aria-modal="false" aria-labelledby="card-name" hidden>
+    <button class="card-close" type="button" aria-label="Close">×</button>
+    <img class="card-image" alt="" />
+    <div class="card-body">
+      <div class="card-name" id="card-name"></div>
+      <div class="card-meta"></div>
+      <p class="card-blurb"></p>
+      <div class="card-links">
+        <a class="card-more" target="_top">Read more →</a>
+        <a class="card-site" target="_blank" rel="noopener">Website ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/archipelago/assets/archipelago-data.js" defer></script>
   <script src="/archipelago/assets/archipelago-map.js" defer></script>
   <script>
     (function() {

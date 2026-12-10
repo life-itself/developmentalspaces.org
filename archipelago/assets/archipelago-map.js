@@ -156,7 +156,19 @@ const archipelagoPassages = [
         tooltip.style.top = (e.clientY - 10) + 'px';
       });
       a.addEventListener('mouseleave', function() { tooltip.classList.remove('visible'); });
+      // A click opens the card; the card links on to the place's page.
+      // Cmd/ctrl/middle click still open the page directly.
+      a.addEventListener('click', function(e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+        if (!openCard(place, a)) return;
+        e.preventDefault(); e.stopPropagation();
+        tooltip.classList.remove('visible');
+      });
     });
+    svg.addEventListener('click', closeCard);
+    document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeCard(); });
+    var closeBtn = document.querySelector('#archipelago-card .card-close');
+    if (closeBtn) closeBtn.addEventListener('click', closeCard);
 
     // Compass
     var compass = svgEl('g', { transform: 'translate(86,694)', stroke: PALE, 'stroke-width': '0.8', opacity: '0.4', fill: 'none' }, svg);
@@ -173,6 +185,38 @@ const archipelagoPassages = [
     var hero = document.getElementById('map-hero');
     if (hero && hero.scrollWidth > hero.clientWidth) hero.scrollLeft = hero.scrollWidth * (730 / 1200) - hero.clientWidth / 2;
 
+    return true;
+  }
+
+  var lastIsland = null;
+  function closeCard() {
+    var card = document.getElementById('archipelago-card');
+    if (!card || card.hidden) return;
+    card.hidden = true;
+    if (lastIsland) lastIsland.focus({ preventScroll: true });
+  }
+  // Returns false when there is nothing to show, so the click falls through to the link.
+  function openCard(place, island) {
+    var card = document.getElementById('archipelago-card');
+    var info = (typeof archipelagoInfo !== 'undefined' && archipelagoInfo[place.id]) || null;
+    if (!card || !info) return false;
+    lastIsland = island;
+    var img = card.querySelector('.card-image');
+    if (info.image) { img.hidden = false; img.src = info.image; } else { img.hidden = true; img.removeAttribute('src'); }
+    card.querySelector('.card-name').textContent = info.title;
+    card.querySelector('.card-meta').textContent = [info.location, info.type, info.founded ? 'since ' + info.founded : ''].filter(Boolean).join(' · ');
+    card.querySelector('.card-blurb').textContent = info.blurb;
+    card.querySelector('.card-more').href = BASE + '/places/' + place.id;
+    var site = card.querySelector('.card-site');
+    if (info.website) { site.hidden = false; site.href = info.website; } else { site.hidden = true; }
+    card.hidden = false;
+    // Beside the island on wide screens (a narrow screen pins it to the bottom in CSS).
+    var r = island.querySelector('image').getBoundingClientRect();
+    var W = window.innerWidth, H = window.innerHeight, cw = card.offsetWidth, ch = card.offsetHeight;
+    var left = r.right + 18; if (left + cw > W - 12) left = r.left - cw - 18; if (left < 12) left = 12;
+    var top = r.top + r.height / 2 - ch / 2; top = Math.max(12, Math.min(H - ch - 12, top));
+    card.style.left = left + 'px'; card.style.top = top + 'px';
+    card.querySelector('.card-more').focus({ preventScroll: true });
     return true;
   }
 

@@ -6,6 +6,7 @@ country: "India"
 lat: 12.0052
 lng: 79.8069
 type: township / intentional community
+founded: 1968
 video: ""
 image: "https://screenshotit.app/auroville.org"
 ---

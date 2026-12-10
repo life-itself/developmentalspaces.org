@@ -6,6 +6,7 @@ country: "Portugal"
 lat: 38.0167
 lng: -8.6833
 type: community / residency
+founded: 2014
 rating: 6
 video: "https://youtu.be/btBqOboLdOg?feature=shared"
 image: "https://screenshotit.app/traditionaldreamfactory.com"

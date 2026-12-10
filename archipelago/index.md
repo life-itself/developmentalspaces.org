@@ -1,7 +1,7 @@
 ---
 layout: plain
 title: Archipelago of Renaissance
-description: "Mapping an emerging island-chain of places where a regenerative, second renaissance culture is seeding"
+description: "Mapping spaces of a regenerative, second renaissance culture"
 image: "https://screenshotit.app/https://developmentalspaces.org/archipelago@social"
 ---
 
@@ -84,6 +84,28 @@ image: "https://screenshotit.app/https://developmentalspaces.org/archipelago@soc
     letter-spacing: 0.08em;
     white-space: nowrap;
   }
+  .arch-places { background: #f5f0e8; padding: 5rem 2rem 1rem; }
+  .arch-places-inner { max-width: 1120px; margin: 0 auto; font-family: 'Cormorant Garamond', Georgia, serif; color: #2c3e50; }
+  .arch-places h2, .arch-places h3, .about-inner h2 { font-family: 'Cormorant Garamond', Georgia, serif !important; font-weight: 400; color: #14405c; letter-spacing: 0.04em; margin: 0 0 0.5rem 0; border: none; padding: 0; }
+  .arch-places h2 { font-size: 2.2rem; }
+  .arch-places h3 { font-size: 1.6rem; margin-top: 3.5rem; }
+  .arch-places h2 a, .arch-places h3 a, .about-inner h2 a { display: none; }
+  .arch-lede { font-size: 1.2rem; font-weight: 300; line-height: 1.6; margin: 0 0 2rem 0; max-width: 40rem; }
+  .arch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 2.5rem 2rem; }
+  .arch-card { display: block; text-decoration: none !important; color: inherit; }
+  .arch-card img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; background: #14405c; margin: 0 0 0.8rem 0; border-radius: 2px; filter: saturate(0.85); transition: filter 0.3s, opacity 0.3s; }
+  .arch-card:hover img { filter: none; opacity: 0.92; }
+  .arch-card span { display: block; }
+  .arch-card .arch-card-ph { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 10; background: radial-gradient(circle at 50% 45%, #1f6694, #14405c); margin: 0 0 0.8rem 0; border-radius: 2px; }
+  .arch-card .arch-card-ph img { width: auto; height: 38%; aspect-ratio: auto; background: none; margin: 0; filter: none; object-fit: contain; }
+  .arch-card-t { font-size: 1.45rem; color: #14405c; line-height: 1.2; }
+  .arch-card:hover .arch-card-t { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+  .arch-card-m { font-style: italic; font-size: 1.02rem; color: #5b6b78; margin-top: 0.15rem; }
+  .arch-card-d { font-size: 1.08rem; font-weight: 400; line-height: 1.5; margin-top: 0.4rem; }
+  .arch-events { font-size: 1.2rem; line-height: 1.7; }
+  .arch-events a { color: #14405c; text-underline-offset: 3px; }
+  @media (max-width: 800px) { .arch-places { padding: 3.5rem 1.25rem 0.5rem; } .arch-grid { gap: 2rem; } }
+
   .about-section {
     background: #f5f0e8;
     padding: 5rem 2rem;
@@ -196,14 +218,40 @@ image: "https://screenshotit.app/https://developmentalspaces.org/archipelago@soc
   <iframe src="/archipelago/map.html" title="Archipelago map" loading="eager" referrerpolicy="no-referrer" scrolling="no"></iframe>
 </div>
 
+<section class="arch-places" id="places">
+<div class="arch-places-inner">
+<h2>The islands</h2>
+<p class="arch-lede">15 places where this culture is taking root. Each one is an island on the map above.</p>
+<div class="arch-grid">
+<a class="arch-card" href="/archipelago/places/the-alembic"><img src="https://screenshotit.app/www.berkeleyalembic.org" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">The Alembic</span><span class="arch-card-m">California · Community / Gathering Space</span><span class="arch-card-d">A community and gathering space in California.</span></a>
+<a class="arch-card" href="/archipelago/places/auroville"><img src="https://screenshotit.app/auroville.org" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Auroville</span><span class="arch-card-m">Tamil Nadu, India · Township / Intentional Community · since 1968</span><span class="arch-card-d">An international township in south India, founded in 1968 as an experiment in human unity, home to around 3,000 people from some 60 countries.</span></a>
+<a class="arch-card" href="/archipelago/places/brave-earth"><img src="https://screenshotit.app/www.braveearth.com" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Brave Earth</span><span class="arch-card-m">Costa Rica · Healing Community</span><span class="arch-card-d">A healing and regenerative community in Costa Rica.</span></a>
+<a class="arch-card" href="/archipelago/places/casa-tilo"><img src="https://screenshotit.app/www.eltilo.casa" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Casa Tilo</span><span class="arch-card-m">Spain · Community / Retreat</span><span class="arch-card-d">A community and retreat space in Spain.</span></a>
+<a class="arch-card" href="/archipelago/places/clear-sky-retreat-center"><img src="https://screenshotit.app/www.clearskycenter.org" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Clear Sky Retreat Center</span><span class="arch-card-m">Canada · Retreat Centre</span><span class="arch-card-d">A meditation and retreat centre in the Canadian Rockies.</span></a>
+<a class="arch-card" href="/archipelago/places/emerge-lakefront"><img src="https://screenshotit.app/emergelakefront.org" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Emerge Lakefront</span><span class="arch-card-m">Sweden · Community / Gathering Space</span><span class="arch-card-d">A metamodern gathering and community space in Sweden.</span></a>
+<a class="arch-card" href="/archipelago/places/feytopia"><img src="https://screenshotit.app/feytopia.com" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Feytopia</span><span class="arch-card-m">France · Intentional Community</span><span class="arch-card-d">A creative and intentional community in France.</span></a>
+<a class="arch-card" href="/archipelago/places/future-thinkers-smart-village"><img src="https://screenshotit.app/futurethinkers.org/village" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Future Thinkers Smart Village</span><span class="arch-card-m">Canada · Intentional Community</span><span class="arch-card-d">An intentional community and smart village in Canada.</span></a>
+<a class="arch-card" href="/archipelago/places/life-itself-riverside-hub"><img src="https://screenshotit.app/lifeitself.org/hubs/riverside" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Life Itself Riverside Hub</span><span class="arch-card-m">Bergerac, France · Praxis Hub / Coliving</span><span class="arch-card-d">Life Itself's Riverside Hub in Bergerac, Dordogne, France. A space for conscious coliving, residencies, and practice.</span></a>
+<a class="arch-card" href="/archipelago/places/liminal-village"><img src="https://screenshotit.app/liminalvillage.com" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Liminal Village</span><span class="arch-card-m">Italy · Regenerative Village</span><span class="arch-card-d">A regenerative village and community in Italy.</span></a>
+<a class="arch-card" href="/archipelago/places/monastic-academy"><img src="https://screenshotit.app/www.monasticacademy.com" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Monastic Academy</span><span class="arch-card-m">Vermont · Monastery · since 2012</span><span class="arch-card-d">A contemplative training monastery in Vermont.</span></a>
+<a class="arch-card" href="/archipelago/places/sky-meadow-retreat"><span class="arch-card-ph"><img src="/archipelago/assets/islands/07.webp" alt="" loading="lazy" decoding="async" /></span><span class="arch-card-t">Sky Meadow Retreat</span><span class="arch-card-m">Vermont · Retreat</span><span class="arch-card-d">A retreat space in Vermont.</span></a>
+<a class="arch-card" href="/archipelago/places/tamera"><img src="https://screenshotit.app/www.tamera.org" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Tamera</span><span class="arch-card-m">Portugal · Intentional Community · since 1995</span><span class="arch-card-d">A peace research village and intentional community in southern Portugal.</span></a>
+<a class="arch-card" href="/archipelago/places/traditional-dream-factory"><img src="https://screenshotit.app/traditionaldreamfactory.com" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Traditional Dream Factory</span><span class="arch-card-m">Portugal · Community / Residency · since 2014</span><span class="arch-card-d">A community and residency space in Portugal.</span></a>
+<a class="arch-card" href="/archipelago/places/transformational-connection-hub"><img src="https://screenshotit.app/www.transformationalconnection.com/transformational-connection-house-booking" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Transformational Connection Hub</span><span class="arch-card-m">Portugal · Community Hub</span><span class="arch-card-d">A transformational community and connection space in Portugal.</span></a>
+</div>
+<h3>Gatherings</h3>
+<p class="arch-lede">Events rather than places you can stay year-round, so they are not on the map.</p>
+<p class="arch-events"><a href="/archipelago/places/borderland">Borderland</a>, Sweden &nbsp;·&nbsp; <a href="/archipelago/places/realisation-festival">The Realisation Festival</a>, UK</p>
+</div>
+</section>
+
 <div class="about-section">
   <div class="about-inner">
     <h2>What is Archipelago?</h2>
-    <p>A curated map of places where a regenerative, second renaissance culture is seeding — intentional communities, retreat centres, festivals, and living experiments scattered across the world.</p>
+    <p>A curated map of places where a regenerative, second renaissance culture is seeding — intentional communities, retreat centres and living experiments scattered across the world.</p>
     <p>Not a comprehensive catalog, but a living constellation. Fewer, deeper profiles revealing the center of an emergent field. Each island distinct, together forming a visible geography of culture in motion.</p>
     <p>A collaboration of <a href="https://tuckerwalsh.substack.com">Tucker Walsh</a>, <a href="https://lifeitself.org/">Life Itself</a>, Marin Petrov, and <a href="https://coliven.com">Coliven</a>.</p>
     <div class="about-links">
-      <a href="/archipelago/places">Explore Places →</a>
       <a href="/archipelago/about">About &amp; FAQ →</a>
     </div>
   </div>

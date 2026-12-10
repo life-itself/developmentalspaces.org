@@ -6,6 +6,7 @@ country: "Portugal"
 lat: 37.7435
 lng: -8.2266
 type: intentional community
+founded: 1995
 rating: 3
 video: ""
 image: "https://screenshotit.app/www.tamera.org"
