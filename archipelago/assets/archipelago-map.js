@@ -6,7 +6,7 @@
 const archipelagoPlaces = [
   { id: "future-thinkers-smart-village", title: "Future Thinkers", location: "Canada", x: 88, y: 298, shape: "03", w: 15 },
   { id: "clear-sky-retreat-center", title: "Clear Sky", location: "Canada", x: 160, y: 330, shape: "10", w: 14 },
-  { id: "the-alembic", title: "The Alembic", location: "California", x: 100, y: 512, shape: "13", w: 14 },
+  { id: "landwell", title: "Landwell", location: "Marin County, California", x: 78, y: 470, shape: "13", w: 14 },
   { id: "monastic-academy", title: "Monastic Academy", location: "Vermont", x: 362, y: 382, shape: "01", w: 25 },
   { id: "sky-meadow-retreat", title: "Sky Meadow", location: "Vermont", x: 352, y: 440, shape: "07", w: 13 },
   { id: "brave-earth", title: "Brave Earth", location: "Costa Rica", x: 384, y: 650, shape: "09", w: 15 },
@@ -15,15 +15,13 @@ const archipelagoPlaces = [
   { id: "feytopia", title: "Feÿtopia", location: "Burgundy, France", x: 776, y: 330, shape: "14", w: 16 },
   { id: "casa-tilo", title: "Casa Tilo", location: "near Barcelona, Spain", x: 808, y: 404, shape: "11", w: 15 },
   { id: "liminal-village", title: "Liminal Village", location: "Italy", x: 900, y: 378, shape: "05", w: 14 },
-  { id: "transformational-connection-hub", title: "Connection Hub", location: "Portugal", x: 652, y: 462, shape: "15", w: 14 },
-  { id: "traditional-dream-factory", title: "Traditional Dream Factory", location: "Portugal", x: 566, y: 494, shape: "04", w: 26 },
-  { id: "tamera", title: "Tamera", location: "Portugal", x: 668, y: 524, shape: "08", w: 15 },
+  { id: "traditional-dream-factory", title: "Traditional Dream Factory", location: "Portugal", x: 590, y: 496, shape: "04", w: 26 },
+  { id: "tamera", title: "Tamera", location: "Portugal", x: 668, y: 456, shape: "08", w: 15 },
   { id: "auroville", title: "Auroville", location: "Tamil Nadu, India", x: 1060, y: 640, shape: "16", w: 15 },
 ];
 
 // Centres: somewhere with energy but no island on the map yet. Drawn as a dotted shoal.
 const archipelagoCentres = [
-  { title: "Marin", x: 58, y: 452 },
   { title: "Asheville", x: 306, y: 548 },
   { title: "England", x: 676, y: 286 },
   { title: "Stockholm", x: 990, y: 150 },
@@ -33,13 +31,13 @@ const archipelagoCentres = [
 // Names written on the water.
 const archipelagoWaters = [
   { title: "The Rockies", x: 122, y: 256 },
-  { title: "The Bay", x: 92, y: 412 },
+  { title: "The Bay", x: 92, y: 428 },
   { title: "New England", x: 358, y: 338 },
   { title: "Blue Ridge", x: 312, y: 508 },
   { title: "Costa Rica", x: 384, y: 702 },
   { title: "Albion", x: 676, y: 246 },
   { title: "The Nordics", x: 955, y: 112 },
-  { title: "Alentejo", x: 610, y: 584 },
+  { title: "Alentejo", x: 612, y: 566 },
   { title: "Tuscany", x: 982, y: 384 },
   { title: "Coromandel", x: 1060, y: 598 },
 ];
@@ -48,8 +46,8 @@ const archipelagoWaters = [
 const archipelagoPassages = [
   ["emerge-lakefront", "England"], ["emerge-lakefront", "feytopia"], ["England", "life-itself-riverside-hub"],
   ["life-itself-riverside-hub", "feytopia"], ["life-itself-riverside-hub", "casa-tilo"], ["casa-tilo", "liminal-village"],
-  ["life-itself-riverside-hub", "transformational-connection-hub"], ["life-itself-riverside-hub", "monastic-academy"],
-  ["monastic-academy", "Asheville"], ["the-alembic", "Asheville"], ["liminal-village", "auroville"], ["auroville", "Bali"],
+  ["life-itself-riverside-hub", "tamera"], ["tamera", "traditional-dream-factory"], ["life-itself-riverside-hub", "monastic-academy"],
+  ["monastic-academy", "Asheville"], ["landwell", "Asheville"], ["liminal-village", "auroville"], ["auroville", "Bali"],
 ];
 
 (function() {

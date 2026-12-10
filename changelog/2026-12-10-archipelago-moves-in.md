@@ -18,7 +18,7 @@ The map was redrawn on the way in:
 
 ![A card open beside the island of Tamera, showing a picture, location, type and founding year](images/2026-12-10-archipelago-card.png)
 
-The places are now listed with pictures below the map. The list was pruned to fifteen, Auroville was added, and festivals moved to their own short list of gatherings.
+The places are now listed with pictures below the map. Only places someone we know can vouch for are on the map: fourteen for now, with Auroville and Landwell added. Places we have only heard of, and festivals, are listed separately below it.
 
 ![The islands listed as a grid of cards, each with a picture, location and one-line description](images/2026-12-10-archipelago-places.png)
 

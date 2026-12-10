@@ -16,7 +16,7 @@ const places = fs.readdirSync(path.join(ROOT, 'places')).filter(f => f.endsWith(
   m[1].split('\n').forEach(l => { const k = l.match(/^(\w+):\s*"?(.*?)"?\s*$/); if (k) fm[k[1]] = k[2]; });
   const blurb = m[2].split('\n').filter(l => l.trim() && !/^(!\[|- \*\*|\[←|https?:\/\/)/.test(l.trim())).join(' ').trim();
   const type = titleCase(fm.type || '');
-  return { id: f.replace(/\.md$/, ''), title: fm.title, location: fm.location, type, founded: fm.founded || '', image: fm.image || '', website: fm.url || '', blurb, event: /festival/i.test(type) };
+  return { id: f.replace(/\.md$/, ''), title: fm.title, location: fm.location, type, founded: fm.founded || '', image: fm.image || '', website: fm.url || '', blurb, event: /festival/i.test(type), vouched: fm.vouched !== 'false' };
 }).sort((a, b) => a.title.replace(/^The /, '').localeCompare(b.title.replace(/^The /, '')));
 
 // which cut-out each island uses, read from the map file (used where a place has no picture)
@@ -30,7 +30,7 @@ fs.writeFileSync(path.join(ROOT, 'assets', 'archipelago-data.js'), '// Generated
 // 2. grid on the main page
 const meta = p => [p.location, p.type, p.founded && 'since ' + p.founded].filter(Boolean).map(esc).join(' · ');
 const card = p => `<a class="arch-card" href="/archipelago/places/${p.id}">${p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy" decoding="async" />` : `<span class="arch-card-ph">${p.shape ? `<img src="/archipelago/assets/islands/${p.shape}.webp" alt="" loading="lazy" decoding="async" />` : ''}</span>`}<span class="arch-card-t">${esc(p.title)}</span><span class="arch-card-m">${meta(p)}</span><span class="arch-card-d">${esc(p.blurb)}</span></a>`;
-const islands = places.filter(p => !p.event), events = places.filter(p => p.event);
+const islands = places.filter(p => !p.event && p.vouched), events = places.filter(p => p.event), heard = places.filter(p => !p.event && !p.vouched);
 const grid = `<section class="arch-places" id="places">
 <div class="arch-places-inner">
 <h2>The islands</h2>
@@ -38,6 +38,9 @@ const grid = `<section class="arch-places" id="places">
 <div class="arch-grid">
 ${islands.map(card).join('\n')}
 </div>
+<h3>Heard of, not yet vouched for</h3>
+<p class="arch-lede">Places we have been pointed to but where nobody we know has yet been and can vouch for them. They are not on the map. If you know one, tell us.</p>
+<p class="arch-events">${heard.map(p => `<a href="/archipelago/places/${p.id}">${esc(p.title)}</a>, ${esc(p.location)}`).join(' &nbsp;·&nbsp; ')}</p>
 <h3>Gatherings</h3>
 <p class="arch-lede">Events rather than places you can stay year-round, so they are not on the map.</p>
 <p class="arch-events">${events.map(p => `<a href="/archipelago/places/${p.id}">${esc(p.title)}</a>, ${esc(p.location)}`).join(' &nbsp;·&nbsp; ')}</p>
@@ -61,6 +64,14 @@ The islands of the archipelago: places where a regenerative, second renaissance 
 |-------|----------|------|
 ${islands.map(row).join('\n')}
 
+## Heard of, not yet vouched for
+
+Places we have been pointed to but where nobody we know has yet been and can vouch for them. They are not on the map.
+
+| Place | Location | Type |
+|-------|----------|------|
+${heard.map(row).join('\n')}
+
 ## Gatherings
 
 Events rather than places you can stay year-round, so they are listed here and not on the map.
@@ -69,4 +80,4 @@ Events rather than places you can stay year-round, so they are listed here and n
 |-------|----------|------|
 ${events.map(row).join('\n')}
 `);
-console.log(islands.length + ' places, ' + events.length + ' gatherings');
+console.log(islands.length + ' places, ' + heard.length + ' heard of, ' + events.length + ' gatherings');

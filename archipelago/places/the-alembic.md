@@ -6,6 +6,7 @@ country: "USA"
 lat: 37.7749
 lng: -122.4194
 type: community / gathering space
+vouched: false
 rating: 7
 video: ""
 image: ""
@@ -15,6 +16,6 @@ image: ""
 - **Type:** Community / Gathering Space
 - **Website:** https://www.berkeleyalembic.org
 
-[← Back to the map](/archipelago)
+[← Back to all places](/archipelago#places)
 
 A community and gathering space in California.

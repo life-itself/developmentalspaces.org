@@ -10,7 +10,8 @@ const archipelagoInfo = {
   "website": "https://www.berkeleyalembic.org",
   "blurb": "A community and gathering space in California.",
   "event": false,
-  "shape": "13"
+  "vouched": false,
+  "shape": ""
  },
  "auroville": {
   "id": "auroville",
@@ -22,6 +23,7 @@ const archipelagoInfo = {
   "website": "https://auroville.org",
   "blurb": "An international township in south India, founded in 1968 as an experiment in human unity, home to around 3,000 people from some 60 countries.",
   "event": false,
+  "vouched": true,
   "shape": "16"
  },
  "borderland": {
@@ -34,6 +36,7 @@ const archipelagoInfo = {
   "website": "https://www.theborderland.se/",
   "blurb": "A participatory, co-created festival in Sweden.",
   "event": true,
+  "vouched": true,
   "shape": ""
  },
  "brave-earth": {
@@ -46,6 +49,7 @@ const archipelagoInfo = {
   "website": "https://www.braveearth.com/",
   "blurb": "A healing and regenerative community in Costa Rica.",
   "event": false,
+  "vouched": true,
   "shape": "09"
  },
  "casa-tilo": {
@@ -58,6 +62,7 @@ const archipelagoInfo = {
   "website": "https://www.eltilo.casa",
   "blurb": "A community and retreat space in Spain.",
   "event": false,
+  "vouched": true,
   "shape": "11"
  },
  "clear-sky-retreat-center": {
@@ -70,6 +75,7 @@ const archipelagoInfo = {
   "website": "https://www.clearskycenter.org/",
   "blurb": "A meditation and retreat centre in the Canadian Rockies.",
   "event": false,
+  "vouched": true,
   "shape": "10"
  },
  "emerge-lakefront": {
@@ -82,6 +88,7 @@ const archipelagoInfo = {
   "website": "https://emergelakefront.org/",
   "blurb": "A metamodern gathering and community space in Sweden.",
   "event": false,
+  "vouched": true,
   "shape": "12"
  },
  "feytopia": {
@@ -94,6 +101,7 @@ const archipelagoInfo = {
   "website": "https://feytopia.com/",
   "blurb": "A creative and intentional community in France.",
   "event": false,
+  "vouched": true,
   "shape": "14"
  },
  "future-thinkers-smart-village": {
@@ -106,7 +114,21 @@ const archipelagoInfo = {
   "website": "https://futurethinkers.org/village/",
   "blurb": "An intentional community and smart village in Canada.",
   "event": false,
+  "vouched": true,
   "shape": "03"
+ },
+ "landwell": {
+  "id": "landwell",
+  "title": "Landwell",
+  "location": "Marin County, California",
+  "type": "Land / Programme",
+  "founded": "",
+  "image": "",
+  "website": "",
+  "blurb": "A place on the land in Marin County, north of San Francisco, and the programme of the same name that runs there.",
+  "event": false,
+  "vouched": true,
+  "shape": "13"
  },
  "life-itself-riverside-hub": {
   "id": "life-itself-riverside-hub",
@@ -118,6 +140,7 @@ const archipelagoInfo = {
   "website": "https://lifeitself.org/hubs/riverside",
   "blurb": "Life Itself's Riverside Hub in Bergerac, Dordogne, France. A space for conscious coliving, residencies, and practice.",
   "event": false,
+  "vouched": true,
   "shape": "02"
  },
  "liminal-village": {
@@ -130,6 +153,7 @@ const archipelagoInfo = {
   "website": "https://liminalvillage.com/",
   "blurb": "A regenerative village and community in Italy.",
   "event": false,
+  "vouched": true,
   "shape": "05"
  },
  "monastic-academy": {
@@ -142,7 +166,21 @@ const archipelagoInfo = {
   "website": "https://www.monasticacademy.com/",
   "blurb": "A contemplative training monastery in Vermont.",
   "event": false,
+  "vouched": true,
   "shape": "01"
+ },
+ "possibility-alliance": {
+  "id": "possibility-alliance",
+  "title": "Possibility Alliance",
+  "location": "Maine",
+  "type": "Intentional Community",
+  "founded": "",
+  "image": "https://screenshotit.app/www.bostonglobe.com/metro/2019/06/22/they-quit-petroleum-electricity-and-money-and-found-happiness/gbU91CTDP0vT1VqzdpbW1M/story.html",
+  "website": "https://www.bostonglobe.com/metro/2019/06/22/they-quit-petroleum-electricity-and-money-and-found-happiness/gbU91CTDP0vT1VqzdpbW1M/story.html",
+  "blurb": "A radical simplicity community in Maine that has given up petroleum, electricity, and money.",
+  "event": false,
+  "vouched": false,
+  "shape": ""
  },
  "realisation-festival": {
   "id": "realisation-festival",
@@ -154,6 +192,7 @@ const archipelagoInfo = {
   "website": "https://realisationfestival.com",
   "blurb": "A festival in the UK exploring consciousness, practice, and cultural emergence.",
   "event": true,
+  "vouched": true,
   "shape": ""
  },
  "sky-meadow-retreat": {
@@ -166,6 +205,7 @@ const archipelagoInfo = {
   "website": "",
   "blurb": "A retreat space in Vermont.",
   "event": false,
+  "vouched": true,
   "shape": "07"
  },
  "tamera": {
@@ -178,6 +218,7 @@ const archipelagoInfo = {
   "website": "https://www.tamera.org",
   "blurb": "A peace research village and intentional community in southern Portugal.",
   "event": false,
+  "vouched": true,
   "shape": "08"
  },
  "traditional-dream-factory": {
@@ -190,18 +231,7 @@ const archipelagoInfo = {
   "website": "https://traditionaldreamfactory.com/",
   "blurb": "A community and residency space in Portugal.",
   "event": false,
+  "vouched": true,
   "shape": "04"
- },
- "transformational-connection-hub": {
-  "id": "transformational-connection-hub",
-  "title": "Transformational Connection Hub",
-  "location": "Portugal",
-  "type": "Community Hub",
-  "founded": "",
-  "image": "https://screenshotit.app/www.transformationalconnection.com/transformational-connection-house-booking",
-  "website": "https://www.transformationalconnection.com/transformational-connection-house-booking",
-  "blurb": "A transformational community and connection space in Portugal.",
-  "event": false,
-  "shape": "15"
  }
 };

@@ -115,7 +115,7 @@ Check the result at desktop width and at phone width (where the sea scrolls side
 node docs/archipelago/build.js
 ```
 
-This reads `archipelago/places/*.md` and writes three things: the details shown in the card that opens when an island is clicked (`assets/archipelago-data.js`), the grid of places on the main page (`index.md`), and the plain list (`places/index.md`). Do not edit those by hand. A place whose `type` contains "festival" goes under Gatherings and should not be given an island. Optional frontmatter `founded: 1995` shows as "since 1995".
+This reads `archipelago/places/*.md` and writes three things: the details shown in the card that opens when an island is clicked (`assets/archipelago-data.js`), the grid of places on the main page (`index.md`), and the plain list (`places/index.md`). Do not edit those by hand. A place whose `type` contains "festival" goes under Gatherings and should not be given an island. **Only vouched places go on the map** (Rufus, 2026-12-10): someone we know must have been there and stand behind it. A place we have only heard of gets `vouched: false` in its frontmatter, is listed under "Heard of, not yet vouched for" and gets no island. Optional frontmatter `founded: 1995` shows as "since 1995".
 
 ## Step 4: Commit
 
