@@ -15,7 +15,7 @@ The islands of the archipelago: places where a regenerative, second renaissance 
 | [Emerge Lakefront](/archipelago/places/emerge-lakefront) | Sweden | Community / Gathering Space |
 | [Feytopia](/archipelago/places/feytopia) | France | Intentional Community |
 | [Future Thinkers Smart Village](/archipelago/places/future-thinkers-smart-village) | Canada | Intentional Community |
-| [Landwell](/archipelago/places/landwell) | Marin County, California | Land / Programme |
+| [Landwell](/archipelago/places/landwell) | Marin County, California | Regenerative Demonstration Site |
 | [Life Itself Riverside Hub](/archipelago/places/life-itself-riverside-hub) | Bergerac, France | Praxis Hub / Coliving |
 | [Liminal Village](/archipelago/places/liminal-village) | Italy | Regenerative Village |
 | [Monastic Academy](/archipelago/places/monastic-academy) | Vermont | Monastery |

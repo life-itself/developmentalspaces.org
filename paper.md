@@ -3,7 +3,7 @@ title: "Developmental Spaces: Cultural incubators for a time of transformation"
 description: The whitepaper. Rufus Pollock, Rosie Bell and Boaz Feldman. September 2025.
 showSidebar: false
 showToc: true
-image: "https://screenshotit.app/https://developmentalspaces.org/paper@social"
+image: /assets/og/paper.jpg
 ---
 
 <div className="cc-paperhead not-prose">

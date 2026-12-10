@@ -84,7 +84,7 @@ image: /archipelago/assets/og-map.jpg
     letter-spacing: 0.08em;
     white-space: nowrap;
   }
-  .arch-places { background: #f5f0e8; padding: 5rem 2rem 1rem; }
+  .arch-places { background: #f5f0e8; padding: 1.5rem 2rem 4rem; }
   .arch-places-inner { max-width: 1120px; margin: 0 auto; font-family: 'Cormorant Garamond', Georgia, serif; color: #2c3e50; }
   .arch-places h2, .arch-places h3, .about-inner h2 { font-family: 'Cormorant Garamond', Georgia, serif !important; font-weight: 400; color: #14405c; letter-spacing: 0.04em; margin: 0 0 0.5rem 0; border: none; padding: 0; }
   .arch-places h2 { font-size: 2.2rem; }
@@ -104,11 +104,11 @@ image: /archipelago/assets/og-map.jpg
   .arch-card-d { font-size: 1.08rem; font-weight: 400; line-height: 1.5; margin-top: 0.4rem; }
   .arch-events { font-size: 1.2rem; line-height: 1.7; }
   .arch-events a { color: #14405c; text-underline-offset: 3px; }
-  @media (max-width: 800px) { .arch-places { padding: 3.5rem 1.25rem 0.5rem; } .arch-grid { gap: 2rem; } }
+  @media (max-width: 800px) { .arch-places { padding: 1rem 1.25rem 3rem; } .arch-grid { gap: 2rem; } }
 
   .about-section {
     background: #f5f0e8;
-    padding: 5rem 2rem;
+    padding: 5rem 2rem 2.5rem;
   }
 
   .about-inner {
@@ -204,7 +204,7 @@ image: /archipelago/assets/og-map.jpg
     }
 
     .about-section {
-      padding: 3.5rem 1.25rem;
+      padding: 3.5rem 1.25rem 1.5rem;
     }
 
     .about-inner p {
@@ -216,6 +216,18 @@ image: /archipelago/assets/og-map.jpg
 
 <div id="map-hero">
   <iframe src="/archipelago/map.html" title="Archipelago map" loading="eager" referrerpolicy="no-referrer" scrolling="no"></iframe>
+</div>
+
+<div class="about-section">
+  <div class="about-inner">
+    <h2>What is Archipelago?</h2>
+    <p>A curated map of places where a regenerative, second renaissance culture is seeding — intentional communities, retreat centres and living experiments scattered across the world.</p>
+    <p>Not a comprehensive catalog, but a living constellation. Fewer, deeper profiles revealing the center of an emergent field. Each island distinct, together forming a visible geography of culture in motion.</p>
+    <p>A collaboration of <a href="https://tuckerwalsh.substack.com">Tucker Walsh</a>, <a href="https://lifeitself.org/">Life Itself</a>, Marin Petrov, and <a href="https://coliven.com">Coliven</a>.</p>
+    <div class="about-links">
+      <a href="/archipelago/about">About &amp; FAQ →</a>
+    </div>
+  </div>
 </div>
 
 <section class="arch-places" id="places">
@@ -230,7 +242,7 @@ image: /archipelago/assets/og-map.jpg
 <a class="arch-card" href="/archipelago/places/emerge-lakefront"><img src="https://screenshotit.app/emergelakefront.org" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Emerge Lakefront</span><span class="arch-card-m">Sweden · Community / Gathering Space</span><span class="arch-card-d">A metamodern gathering and community space in Sweden.</span></a>
 <a class="arch-card" href="/archipelago/places/feytopia"><img src="https://screenshotit.app/feytopia.com" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Feytopia</span><span class="arch-card-m">France · Intentional Community</span><span class="arch-card-d">A creative and intentional community in France.</span></a>
 <a class="arch-card" href="/archipelago/places/future-thinkers-smart-village"><img src="https://screenshotit.app/futurethinkers.org/village" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Future Thinkers Smart Village</span><span class="arch-card-m">Canada · Intentional Community</span><span class="arch-card-d">An intentional community and smart village in Canada.</span></a>
-<a class="arch-card" href="/archipelago/places/landwell"><img src="https://screenshotit.app/ilali.global" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Landwell</span><span class="arch-card-m">Marin County, California · Land / Programme</span><span class="arch-card-d">A place on the land in Marin County, north of San Francisco, and the programme of the same name that runs there. Associated with [Ilali](/examples/ilali).</span></a>
+<a class="arch-card" href="/archipelago/places/landwell"><img src="/archipelago/assets/places/landwell.jpg" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Landwell</span><span class="arch-card-m">Marin County, California · Regenerative Demonstration Site</span><span class="arch-card-d">A 22-acre site in an old floodplain valley, run as a place to show regenerative living, cultural renewal and community resilience in practice.</span></a>
 <a class="arch-card" href="/archipelago/places/life-itself-riverside-hub"><img src="https://screenshotit.app/lifeitself.org/hubs/riverside" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Life Itself Riverside Hub</span><span class="arch-card-m">Bergerac, France · Praxis Hub / Coliving</span><span class="arch-card-d">Life Itself's Riverside Hub in Bergerac, Dordogne, France. A space for conscious coliving, residencies, and practice.</span></a>
 <a class="arch-card" href="/archipelago/places/liminal-village"><img src="https://screenshotit.app/liminalvillage.com" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Liminal Village</span><span class="arch-card-m">Italy · Regenerative Village</span><span class="arch-card-d">A regenerative village and community in Italy.</span></a>
 <a class="arch-card" href="/archipelago/places/monastic-academy"><img src="https://screenshotit.app/www.monasticacademy.com" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Monastic Academy</span><span class="arch-card-m">Vermont · Monastery · since 2012</span><span class="arch-card-d">A contemplative training monastery in Vermont.</span></a>
@@ -246,15 +258,3 @@ image: /archipelago/assets/og-map.jpg
 <p class="arch-events"><a href="/archipelago/places/borderland">Borderland</a>, Sweden &nbsp;·&nbsp; <a href="/archipelago/places/realisation-festival">The Realisation Festival</a>, UK</p>
 </div>
 </section>
-
-<div class="about-section">
-  <div class="about-inner">
-    <h2>What is Archipelago?</h2>
-    <p>A curated map of places where a regenerative, second renaissance culture is seeding — intentional communities, retreat centres and living experiments scattered across the world.</p>
-    <p>Not a comprehensive catalog, but a living constellation. Fewer, deeper profiles revealing the center of an emergent field. Each island distinct, together forming a visible geography of culture in motion.</p>
-    <p>A collaboration of <a href="https://tuckerwalsh.substack.com">Tucker Walsh</a>, <a href="https://lifeitself.org/">Life Itself</a>, Marin Petrov, and <a href="https://coliven.com">Coliven</a>.</p>
-    <div class="about-links">
-      <a href="/archipelago/about">About &amp; FAQ →</a>
-    </div>
-  </div>
-</div>

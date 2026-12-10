@@ -55,7 +55,7 @@ To test a `custom.css` change without waiting for a publish or the edge cache: l
 
 All in `config.json`, and all checked against the deployed HTML, not the preview:
 
-- `image`: default social card (`assets/og-card.jpg`). A page's own `image:` frontmatter overrides it; the main pages point at `https://screenshotit.app/https://developmentalspaces.org/<path>@social`, a screenshot of the live page (2400x1260 webp, cached a day, captured on first request). Drop the frontmatter line to fall back to `og-card.jpg`.
+- `image`: default social card (`assets/og-card.jpg`). A page's own `image:` frontmatter overrides it, but only when it points at a file in this repo: Flowershow then uses that file as `og:image`. A remote URL (such as a screenshotit.app link) is ignored and the page gets a generated card of the default image plus the title. The main pages use 1200 x 630 screenshots of their own top in `assets/og/<page>.jpg` (taken with Playwright at device scale 2, Flowershow badge hidden); re-take one when that page's top changes. `/archipelago` uses `archipelago/assets/og-map.jpg`.
 - `sidebar.paths: ["/wiki"]`: the file-tree sidebar appears only under `/wiki`. Other pages show no tree, so excluded folders cannot leak into one.
 - `head`: raw HTML injected into every page's `<head>` (used for the Organization and WebSite JSON-LD). Site-wide only, so no per-page structured data.
 - `twitter:creator` is emitted by Flowershow as `@flowershowapp` and has no documented setting.

@@ -4,7 +4,7 @@ title: What is a developmental space?
 description: A place dedicated to growth, where a community practises inner development across several domains at once.
 showToc: false
 showSidebar: false
-image: "https://screenshotit.app/https://developmentalspaces.org/what@social"
+image: /assets/og/what.jpg
 ---
 
 <!--

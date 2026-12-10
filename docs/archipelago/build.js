@@ -14,7 +14,9 @@ const places = fs.readdirSync(path.join(ROOT, 'places')).filter(f => f.endsWith(
   const m = src.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   const fm = {};
   m[1].split('\n').forEach(l => { const k = l.match(/^(\w+):\s*"?(.*?)"?\s*$/); if (k) fm[k[1]] = k[2]; });
-  const blurb = m[2].split('\n').filter(l => l.trim() && !/^(!\[|- \*\*|\[←|https?:\/\/)/.test(l.trim())).join(' ').trim();
+  // The card shows the first paragraph of prose, with markdown links reduced to their text.
+  const paras = m[2].split(/\n\s*\n/).map(x => x.trim()).filter(x => x && !/^(!\[|- \*\*|\[←|https?:\/\/)/.test(x));
+  const blurb = (paras[0] || '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\s+/g, ' ').trim();
   const type = titleCase(fm.type || '');
   return { id: f.replace(/\.md$/, ''), title: fm.title, location: fm.location, type, founded: fm.founded || '', image: fm.image || '', website: fm.url || '', blurb, event: /festival/i.test(type), vouched: fm.vouched !== 'false' };
 }).sort((a, b) => a.title.replace(/^The /, '').localeCompare(b.title.replace(/^The /, '')));

@@ -4,7 +4,7 @@ title: About
 description: Resources and a meeting point for the developmental spaces field, an initiative of Life Itself and friends.
 showToc: false
 showSidebar: false
-image: "https://screenshotit.app/https://developmentalspaces.org/about@social"
+image: /assets/og/about.jpg
 ---
 
 <div class="cc-page">

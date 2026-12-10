@@ -5,17 +5,19 @@ location: "Marin County, California"
 country: "USA"
 lat: 38.05
 lng: -122.75
-type: land / programme
+type: regenerative demonstration site
 video: ""
-image: "https://screenshotit.app/ilali.global"
+image: "/archipelago/assets/places/landwell.jpg"
 ---
 
-![](https://screenshotit.app/ilali.global)
+![Aerial view of Landwell: a wooded valley with a house, a greenhouse and a row of solar panels on a dry hillside](/archipelago/assets/places/landwell.jpg)
 
 - **Location:** Marin County, California
-- **Type:** Land / Programme
+- **Type:** Regenerative Demonstration Site
 - **Website:** https://ilali.global/
 
 [← Back to the map](/archipelago)
 
-A place on the land in Marin County, north of San Francisco, and the programme of the same name that runs there. Associated with [Ilali](/examples/ilali).
+A 22-acre site in an old floodplain valley, run as a place to show regenerative living, cultural renewal and community resilience in practice.
+
+Landwell is one of three place-based initiatives of [ILALI](/examples/ilali), a nonprofit founded by Rako Fabionar. The others are Wayfinders, residential programmes for young adults, professionals and groups, and Navella, a bioregional collaboration across local organisations.
