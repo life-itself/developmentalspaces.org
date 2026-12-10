@@ -28,29 +28,12 @@ const archipelagoPlaces = [
       "M3,-16 C7,-18 10,-14 8,-10 C6,-8 4,-12 3,-16"
     ]
   },
-  { id: "possibility-alliance", title: "Possibility Alliance", location: "Maine", url: "/archipelago/places/possibility-alliance",
-    x: 410, y: 170, size: 0.5, filter: "island-wispy",
-    paths: [
-      "M0,-12 C4,-14 8,-10 10,-4 C12,0 10,6 6,10 C2,12 -2,14 -6,10 C-10,6 -12,2 -10,-4 C-8,-8 -4,-14 0,-12",
-      "M10,-4 C13,-2 14,2 12,3 C10,4 10,0 10,-4"
-    ]
-  },
   { id: "the-alembic", title: "The Alembic", location: "California", url: "/archipelago/places/the-alembic",
     x: 180, y: 370, size: 0.55, filter: "island-texture-2",
     paths: [
       "M-4,-20 C0,-24 6,-20 10,-14 C14,-8 16,0 14,8 C12,14 8,18 4,16 C0,14 -2,8 -4,2 C-6,-4 -8,-10 -6,-16 C-5,-18 -4,-20 -4,-20",
       "M10,-14 C14,-18 16,-16 14,-12",
       "M4,16 C6,20 4,22 2,20 C0,18 2,16 4,16"
-    ]
-  },
-  { id: "burning-man", title: "Burning Man", location: "Nevada", url: "/archipelago/places/burning-man",
-    x: 240, y: 420, size: 0.5, filter: "island-wispy",
-    paths: [
-      "M0,-8 C4,-10 8,-6 10,0 C8,4 4,8 0,10 C-4,8 -8,4 -10,0 C-8,-6 -4,-10 0,-8",
-      "M0,-8 C1,-14 2,-18 0,-16 C-2,-14 -1,-10 0,-8",
-      "M10,0 C14,1 16,0 14,-1 C12,-2 10,-1 10,0",
-      "M0,10 C1,14 0,16 -1,14 C-2,12 -1,10 0,10",
-      "M-10,0 C-14,-1 -16,1 -14,2 C-12,1 -10,0 -10,0"
     ]
   },
   { id: "brave-earth", title: "Brave Earth", location: "Costa Rica", url: "/archipelago/places/brave-earth",
@@ -61,46 +44,12 @@ const archipelagoPlaces = [
       "M-10,-6 C-14,-4 -15,0 -13,2 C-11,0 -10,-4 -10,-6"
     ]
   },
-  { id: "eterna", title: "Eterna", location: "Costa Rica", url: "/archipelago/places/eterna",
-    x: 350, y: 550, size: 0.5, filter: "island-wispy",
-    paths: [
-      "M0,10 C-4,8 -8,2 -10,-4 C-12,-10 -8,-16 -4,-14 C0,-12 2,-6 0,0 C-1,4 -1,8 0,10",
-      "M0,10 C4,8 10,0 12,-6 C14,-12 10,-16 6,-12 C2,-8 0,-2 0,10"
-    ]
-  },
-  { id: "tierramor", title: "Tierramor", location: "Costa Rica", url: "/archipelago/places/tierramor",
-    x: 250, y: 570, size: 0.5, filter: "island-texture-2",
-    paths: [
-      "M0,10 C-2,6 -1,0 0,-6 C1,-10 0,-14 -2,-18 C-3,-20 -1,-22 0,-18 C1,-14 2,-10 3,-6 C4,0 6,4 8,0 C10,-4 8,-8 6,-6 C4,-4 3,-2 3,-6",
-      "M0,-6 C-2,-4 -5,-6 -6,-10 C-7,-14 -5,-16 -4,-12 C-3,-8 -1,-6 0,-6"
-    ]
-  },
-  { id: "blue-morpho", title: "Blue Morpho", location: "Peru", url: "/archipelago/places/blue-morpho",
-    x: 380, y: 630, size: 0.55, filter: "island-texture-3",
-    paths: [
-      "M-14,-8 C-10,-12 -4,-10 0,-6 C4,-2 8,0 12,-2 C16,-4 18,-2 16,2 C14,6 8,8 4,6 C0,4 -4,6 -8,4 C-12,2 -16,0 -14,-4 C-14,-6 -14,-8 -14,-8"
-    ]
-  },
-  { id: "realisation-festival", title: "The Realisation Festival", location: "UK", url: "/archipelago/places/realisation-festival",
-    x: 600, y: 200, size: 0.55, filter: "island-texture-2",
-    paths: [
-      "M-2,-16 C2,-18 8,-14 10,-8 C12,-2 14,4 10,8 C6,10 4,14 0,16 C-4,14 -6,10 -8,6 C-10,2 -14,-2 -12,-8 C-10,-12 -6,-16 -2,-16",
-      "M10,-8 C14,-6 16,-2 14,0 C12,2 10,0 10,-8"
-    ]
-  },
   { id: "emerge-lakefront", title: "Emerge Lakefront", location: "Sweden", url: "/archipelago/places/emerge-lakefront",
     x: 720, y: 170, size: 0.6, filter: "island-texture-3",
     paths: [
       "M0,-32 C3,-34 5,-28 4,-22 C3,-16 6,-10 5,-4 C4,2 6,8 4,14 C2,20 4,26 2,30 C0,32 -2,28 -3,22 C-4,16 -2,10 -3,4 C-4,-2 -6,-8 -4,-14 C-2,-20 -4,-26 -2,-30 C-1,-34 0,-34 0,-32",
       "M5,-4 C9,-6 12,-2 10,0 C8,2 6,0 5,-4",
       "M-3,4 C-7,6 -10,4 -8,2 C-6,0 -4,2 -3,4"
-    ]
-  },
-  { id: "borderland", title: "Borderland", location: "Sweden", url: "/archipelago/places/borderland",
-    x: 780, y: 230, size: 0.5, filter: "island-wispy",
-    paths: [
-      "M0,-10 C4,-12 8,-6 10,0 C12,4 8,8 4,10 C0,8 -2,12 -6,8 C-10,4 -8,-2 -6,-6 C-4,-10 -2,-12 0,-10",
-      "M4,10 C6,14 4,16 2,14 C0,12 2,10 4,10"
     ]
   },
   { id: "life-itself-riverside-hub", title: "Life Itself Riverside Hub", location: "France", url: "/archipelago/places/life-itself-riverside-hub",
@@ -145,13 +94,6 @@ const archipelagoPlaces = [
       "M0,-12 C4,-14 8,-8 8,-2 C8,4 4,8 2,12 C0,16 -1,18 -2,14 C-3,10 -4,4 -6,0 C-8,-4 -6,-10 -2,-12 C-1,-14 0,-14 0,-12"
     ]
   },
-  { id: "fools-valley", title: "Fools Valley", location: "Portugal", url: "/archipelago/places/fools-valley",
-    x: 590, y: 590, size: 0.5, filter: "island-wispy",
-    paths: [
-      "M0,8 C-1,4 0,0 0,-4 C0,-8 -2,-12 0,-14 C2,-12 4,-8 4,-4 C4,0 6,-2 8,-6 C10,-8 10,-4 8,-2 C6,0 4,4 2,8 C1,10 0,10 0,8",
-      "M0,-4 C-2,-2 -6,-4 -8,-8 C-9,-10 -7,-12 -6,-8 C-4,-6 -2,-4 0,-4"
-    ]
-  },
   { id: "transformational-connection-hub", title: "Transformational Connection Hub", location: "Portugal", url: "/archipelago/places/transformational-connection-hub",
     x: 540, y: 650, size: 0.5, filter: "island-texture-2",
     paths: [
@@ -159,7 +101,7 @@ const archipelagoPlaces = [
       "M6,8 C8,12 6,16 4,14 C2,12 4,10 6,8"
     ]
   },
-  { id: "nuanu", title: "Nuanu", location: "Bali", url: "/archipelago/places/nuanu",
+  { id: "auroville", title: "Auroville", location: "India", url: "/archipelago/places/auroville",
     x: 950, y: 470, size: 0.55, filter: "island-texture-2",
     paths: [
       "M0,-14 C6,-16 12,-10 14,-4 C16,2 12,8 6,10 C2,12 -2,8 -4,4 C-6,0 -4,-4 -6,-6 C-8,-8 -12,-6 -12,-2 C-12,2 -10,6 -8,4 C-6,2 -6,-2 -6,-6",

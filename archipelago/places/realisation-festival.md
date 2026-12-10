@@ -14,6 +14,6 @@ image: ""
 - **Location:** UK
 - **Type:** Festival
 
-[← Back to the map](/archipelago)
+[← Back to all places](/archipelago/places)
 
 A festival in the UK exploring consciousness, practice, and cultural emergence.
