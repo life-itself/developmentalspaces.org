@@ -6,7 +6,7 @@ const archipelagoInfo = {
   "location": "California",
   "type": "Community / Gathering Space",
   "founded": "",
-  "image": "https://screenshotit.app/www.berkeleyalembic.org",
+  "image": "",
   "website": "https://www.berkeleyalembic.org",
   "blurb": "A community and gathering space in California.",
   "event": false,

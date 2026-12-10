@@ -8,10 +8,8 @@ lng: -122.4194
 type: community / gathering space
 rating: 7
 video: ""
-image: "https://screenshotit.app/www.berkeleyalembic.org"
+image: ""
 ---
-
-![](https://screenshotit.app/www.berkeleyalembic.org)
 
 - **Location:** California
 - **Type:** Community / Gathering Space

@@ -1,11 +1,25 @@
 ---
 date: 2026-12-10
-title: Archipelago moves in
-promote: false
+title: Archipelago moves in, with a new map
+promote: true
 ---
 
-The Archipelago map, which lived on its own site at archipelago.place, is now part of Developmental Spaces at [developmentalspaces.org/archipelago](https://developmentalspaces.org/archipelago). The Find and Learn pages link to it directly.
+Archipelago, the map of places where a regenerative, second renaissance culture is taking root, used to live on its own site at archipelago.place. It is now part of Developmental Spaces at [developmentalspaces.org/archipelago](https://developmentalspaces.org/archipelago), and old links redirect there.
 
-The map was redrawn on the way in. The islands are now cut from Anna Atkins's cyanotype plates of algae, small in a wide sea, with regions named on the water, dotted shoals for centres that have no island yet, and dotted passages between places. The list was pruned to fifteen places, Auroville was added, and festivals moved to their own list.
+The map was redrawn on the way in:
 
-![The Archipelago map: small cream islands scattered across a deep blue sea, with region names and dotted passages between them](images/2026-12-10-archipelago-map.png)
+- **Islands cut from the original plates.** Each island is a specimen from Anna Atkins's 1840s cyanotypes of algae, the images that inspired the first map, small and fragile in a wide sea.
+- **A loose geography.** Islands sit roughly where they are in the world, with Europe stretched and the oceans squeezed. Regions are named on the water.
+- **Centres with no island yet.** Places with energy but nowhere specific to point to, such as Asheville and Stockholm, appear as dotted shoals.
+- **Passages.** Dotted lines trace the routes people travel between places.
+- **A card for each place.** Click an island to see a picture, where it is, what kind of place it is and links onward.
+
+![The Archipelago map: small cream islands scattered across a deep blue sea, with region names on the water and dotted passages between them](images/2026-12-10-archipelago-map.png)
+
+![A card open beside the island of Tamera, showing a picture, location, type and founding year](images/2026-12-10-archipelago-card.png)
+
+The places are now listed with pictures below the map. The list was pruned to fifteen, Auroville was added, and festivals moved to their own short list of gatherings.
+
+![The islands listed as a grid of cards, each with a picture, location and one-line description](images/2026-12-10-archipelago-places.png)
+
+Region names, passages and the choice of places are a first draft, and suggestions are welcome.
