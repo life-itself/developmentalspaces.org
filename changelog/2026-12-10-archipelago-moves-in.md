@@ -4,6 +4,8 @@ title: Archipelago moves in
 promote: false
 ---
 
-The Archipelago map, which lived on its own site at archipelago.place, is now part of Developmental Spaces at [developmentalspaces.org/archipelago](https://developmentalspaces.org/archipelago). The map, the list of places and every place page came across as they were. The Find and Learn pages link to it directly.
+The Archipelago map, which lived on its own site at archipelago.place, is now part of Developmental Spaces at [developmentalspaces.org/archipelago](https://developmentalspaces.org/archipelago). The Find and Learn pages link to it directly.
 
-![The Archipelago map: cream islands on a deep blue sea, each labelled with the name of a place](images/2026-12-10-archipelago-map.png)
+The map was redrawn on the way in. The islands are now cut from Anna Atkins's cyanotype plates of algae, small in a wide sea, with regions named on the water, dotted shoals for centres that have no island yet, and dotted passages between places. The list was pruned to fifteen places, Auroville was added, and festivals moved to their own list.
+
+![The Archipelago map: small cream islands scattered across a deep blue sea, with region names and dotted passages between them](images/2026-12-10-archipelago-map.png)

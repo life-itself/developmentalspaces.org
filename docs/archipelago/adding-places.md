@@ -86,86 +86,28 @@ Keep it short and lowercase. This appears both in frontmatter and in the body in
 
 ## Step 2: Add an island to the map
 
-Edit `assets/archipelago-map.js` and add an entry to the `archipelagoPlaces` array. Each entry looks like this:
+Edit `assets/archipelago-map.js`. The map is a 1200 x 800 sea and everything is placed by hand. There are four lists at the top of the file.
+
+**`archipelagoPlaces`**: one entry per island.
 
 ```javascript
-{ id: "place-slug", title: "Display Name", location: "Country/Region", url: "/archipelago/places/place-slug",
-  x: 500, y: 300, size: 0.55, filter: "island-texture",
-  // Brief description of the shape for future reference
-  paths: [
-    "M0,-14 C6,-16 12,-10 ..."
-  ]
-},
+{ id: "place-slug", title: "Short Name", location: "Region, Country", x: 716, y: 398, shape: "02", w: 24 },
 ```
 
-### Positioning (x, y)
+- `id` is the place file's slug; the island links to `/archipelago/places/<id>`.
+- `x`, `y`: position. Roughly geographic, with Europe stretched wide and the oceans squeezed: the Americas sit at x 60 to 400, Europe at 550 to 1000, Asia beyond. Keep y between 120 and 720 so nothing is cropped on wide screens. Leave about 60 units to the nearest island so labels do not collide.
+- `shape`: which cut-out to use, `01` to `16`, in `assets/islands/`. They are specimens cut from two Anna Atkins cyanotype plates (`docs/archipelago/reference/`), kept as transparent images so the fronds and holes survive. Prefer one no neighbour uses.
+- `w`: width on the map, 13 to 26. Keep islands small: Rufus wants them fragile in a big sea (2026-12-10).
 
-The SVG canvas is `1200 x 800`. Places are laid out as an imaginal island chain, NOT a geographic map, but with loose regional clustering:
+**`archipelagoCentres`**: places with energy but no island yet (Asheville, Stockholm). Drawn as a dotted shoal with an italic name. Not clickable.
 
-- **Americas**: left side (x: 80–310)
-  - North America upper-left (y: 120–370)
-  - Central/South America lower-left (y: 440–600)
-- **Europe**: centre (x: 380–700)
-  - UK & Scandinavia upper-centre (y: 120–200)
-  - France mid-centre (y: 280–340)
-  - Spain & Italy centre-south (y: 320–420)
-  - Portugal cluster centre-south-west (x: 380–490, y: 470–610)
-- **Asia/Pacific**: right side (x: 750–900)
+**`archipelagoWaters`**: region names written on the water.
 
-When placing a new island, check what's nearby and leave breathing room (~60–80px minimum between islands). Look at the existing layout for reference.
+**`archipelagoPassages`**: dotted lines between two islands or centres, by `id` or centre `title`.
 
-### Size
+To make more shapes, cut more specimens from other plates of Atkins's *Photographs of British Algae* (public domain, Met Museum): crop one specimen, set opacity from the red channel (low in the blue ground, high in the specimen), tint it `#f0e9da`, save as webp about 220px on the long side.
 
-Keep `size` between **0.5 and 0.65**. All islands should be roughly similar in visual volume — don't make some significantly bigger than others. Use **0.55** as the default.
-
-### Filter
-
-Pick one of the four SVG displacement filters for variety:
-- `island-texture` — medium organic distortion (seed 1)
-- `island-texture-2` — slightly different character (seed 42)
-- `island-texture-3` — more pronounced distortion (seed 99)
-- `island-wispy` — lighter, finer distortion for small islands
-
-Vary which filter you use across nearby islands so they don't all look the same.
-
-### Paths (the island shape)
-
-This is the most important part for the map's aesthetic. Each island is one or more SVG path strings drawn relative to (0,0). The SVG displacement filter will further distort the edges organically.
-
-**Design principles:**
-- Shapes are inspired by **Anna Atkins cyanotype photograms of algae** — organic, irregular silhouettes with tendrils, inlets, branching fronds, and wispy tips. See `docs/archipelago/reference/arch-1.jpeg` and `docs/archipelago/reference/arch2-cluster.jpeg` for the aesthetic.
-- Do NOT make simple ovals or circles. Create **unique, organic silhouettes** — each island should have a distinct character.
-- Keep shapes relatively small — path coordinates typically range from about -20 to +20 (some up to -35 for taller forms).
-- Use **multiple paths** for complex islands: a main body plus smaller tendril/spur paths that branch off.
-- Use cubic bezier curves (`C`) for smooth organic lines.
-
-**Shape vocabulary — types of forms that work well:**
-- Branching frond with tendril arms
-- Elongated kelp blade with ruffled edges
-- Fan or leaf shape with serrated edge
-- Forked or Y-shaped forms
-- Crescent with wispy tips
-- Coral-like branching
-- Amoeba with pseudopods
-- Teardrop trailing off
-- Compact form with deep inlets/bays
-
-**Example — a branching frond:**
-```javascript
-paths: [
-  // Main body
-  "M-2,-35 C0,-38 3,-36 4,-30 C5,-22 8,-18 6,-10 C4,-2 8,4 10,12 C12,18 8,22 4,20 C0,18 -2,12 -4,8 C-6,4 -8,-2 -6,-10 C-4,-18 -6,-24 -4,-30 C-3,-34 -2,-36 -2,-35",
-  // Right tendril
-  "M6,-10 C10,-14 14,-12 16,-6 C18,0 15,4 12,2 C9,0 8,-4 6,-10",
-  // Left tendril
-  "M-6,-10 C-10,-8 -14,-12 -16,-18 C-17,-22 -14,-24 -12,-20 C-10,-16 -8,-12 -6,-10"
-]
-```
-
-**Style rules:**
-- Fill colour is `#e8dfd0` (warm cream) at `opacity: 0.88` — this is set in the JS render code, not per-island
-- No blur or glow effects — shapes render crisp, with only the turbulence displacement filter for organic edge distortion
-- Labels are rendered automatically below each island in Cormorant Garamond serif
+Check the result at desktop width and at phone width (where the sea scrolls sideways) before publishing.
 
 ## Step 3: Commit
 

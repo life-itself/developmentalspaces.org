@@ -32,35 +32,50 @@
     height: 100%;
   }
 
-  .island-group {
-    cursor: pointer;
-    transition: opacity 0.3s ease;
+  /* Portrait screens: keep the whole sea at full height and let it scroll sideways. */
+  @media (max-aspect-ratio: 1/1) {
+    #map-hero { overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+    #map-hero::-webkit-scrollbar { display: none; }
+    #map-hero svg#archipelago-map { width: auto !important; height: 100% !important; aspect-ratio: 3 / 2; max-width: none; }
+    #map-hero .map-title-overlay, #map-hero .map-grain-overlay, #map-hero .map-scroll-hint { position: fixed; }
+    .hint-wide { display: none; }
+    .hint-narrow { display: inline !important; }
   }
 
-  .island-group:hover {
-    opacity: 0.85;
-  }
+  .island-group { cursor: pointer; transition: opacity 0.3s ease; }
+  .island-group:hover { opacity: 0.8; }
+  .island-group:focus-visible { outline: 1px dashed #efe7d8; outline-offset: 4px; }
 
-  .island-label {
+  .island-label, .island-label-bg {
     font-family: 'Cormorant Garamond', serif;
-    font-weight: 300;
-    font-size: 13px;
-    fill: #e8e0d0;
-    opacity: 0.85;
-    pointer-events: none;
+    font-weight: 400;
+    font-size: 12.5px;
     text-anchor: middle;
+    pointer-events: none;
   }
+  .island-label { fill: #efe7d8; }
+  .island-label-bg { fill: none; stroke: #1a5681; stroke-width: 3.5; stroke-linejoin: round; }
 
-  .island-label-bg {
+  .water-label {
     font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
     font-weight: 300;
-    font-size: 13px;
-    fill: none;
-    stroke: #1a5276;
-    stroke-width: 3;
-    pointer-events: none;
+    font-size: 15px;
+    letter-spacing: 0.42em;
+    fill: #cfe0ea;
+    opacity: 0.5;
     text-anchor: middle;
+    pointer-events: none;
   }
+  .centre-label, .key-label {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 12px;
+    fill: #cfe0ea;
+    opacity: 0.8;
+    pointer-events: none;
+  }
+  .centre-label { text-anchor: middle; }
 
   .map-tooltip {
     position: fixed;
@@ -180,7 +195,7 @@
     </div>
     <svg id="archipelago-map" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%;display:block;"></svg>
     <div class="map-grain-overlay"></div>
-    <div class="map-scroll-hint">scroll to explore &nbsp;↓</div>
+    <div class="map-scroll-hint"><span class="hint-wide">scroll to explore &nbsp;↓</span><span class="hint-narrow" style="display:none">← drag the sea &nbsp;·&nbsp; scroll down ↓</span></div>
   </div>
 
   <div class="map-tooltip" id="archipelago-tooltip">
