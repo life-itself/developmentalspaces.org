@@ -123,9 +123,9 @@ const archipelagoInfo = {
   "location": "Marin County, California",
   "type": "Land / Programme",
   "founded": "",
-  "image": "",
-  "website": "",
-  "blurb": "A place on the land in Marin County, north of San Francisco, and the programme of the same name that runs there.",
+  "image": "https://screenshotit.app/ilali.global",
+  "website": "https://ilali.global/",
+  "blurb": "A place on the land in Marin County, north of San Francisco, and the programme of the same name that runs there. Associated with [Ilali](/examples/ilali).",
   "event": false,
   "vouched": true,
   "shape": "13"

@@ -107,6 +107,8 @@ Edit `assets/archipelago-map.js`. The map is a 1200 x 800 sea and everything is 
 
 To make more shapes, cut more specimens from other plates of Atkins's *Photographs of British Algae* (public domain, Met Museum): crop one specimen, set opacity from the red channel (low in the blue ground, high in the specimen), tint it `#f0e9da`, save as webp about 220px on the long side.
 
+The picture shown when the page is shared (`assets/og-map.jpg`, set as `image:` in `index.md`) is a fixed 1200 x 630 screenshot of `map.html`. Flowershow only uses a page's own share image when it is a file in the repo; a remote one falls back to the site's default card. Re-take it after the map changes.
+
 Check the result at desktop width and at phone width (where the sea scrolls sideways) before publishing.
 
 ## Step 3: Rebuild the derived files
