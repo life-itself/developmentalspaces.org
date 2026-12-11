@@ -91,26 +91,38 @@ image: /archipelago/assets/og-map.jpg
   .arch-places h3 { font-size: 1.6rem; margin-top: 3.5rem; }
   .arch-places h2 a, .arch-places h3 a, .about-inner h2 a { display: none; }
   .arch-lede { font-size: 1.2rem; font-weight: 300; line-height: 1.6; margin: 0 0 2rem 0; max-width: 40rem; }
-  .arch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 2.5rem 2rem; }
-  .arch-card { display: block; text-decoration: none !important; color: inherit; }
-  .arch-card img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; background: #14405c; margin: 0 0 0.8rem 0; border-radius: 2px; filter: saturate(0.85); transition: filter 0.3s, opacity 0.3s; }
-  .arch-card:hover img { filter: none; opacity: 0.92; }
-  .arch-card span { display: block; }
-  .arch-card .arch-card-ph { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 10; background: radial-gradient(circle at 50% 45%, #1f6694, #14405c); margin: 0 0 0.8rem 0; border-radius: 2px; }
-  .arch-card .arch-card-ph img { width: auto; height: 38%; aspect-ratio: auto; background: none; margin: 0; filter: none; object-fit: contain; }
-  .arch-card-t { font-size: 1.45rem; color: #14405c; line-height: 1.2; }
-  .arch-card:hover .arch-card-t { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
-  .arch-card-m { font-style: italic; font-size: 1.02rem; color: #5b6b78; margin-top: 0.15rem; }
-  .arch-card-d { font-size: 1.08rem; font-weight: 400; line-height: 1.5; margin-top: 0.4rem; }
-  .arch-card .arch-card-shoal { position: relative; background: radial-gradient(circle at 50% 45%, #2a6c96, #1d4f70); }
-  .arch-card-shoal i { position: absolute; border: 1.5px dashed rgba(239, 231, 216, 0.6); border-radius: 50%; }
-  .arch-card-shoal i:nth-child(1) { width: 15%; height: 12%; left: 39%; top: 44%; }
-  .arch-card-shoal i:nth-child(2) { width: 8%; height: 7%; left: 53%; top: 53%; }
-  .arch-card-shoal i:nth-child(3) { width: 5%; height: 5%; left: 50%; top: 37%; }
-  .arch-grid-quiet .arch-card img, .arch-grid-quiet .arch-card-ph { filter: saturate(0.4); opacity: 0.85; }
-  .arch-grid-quiet .arch-card:hover img, .arch-grid-quiet .arch-card:hover .arch-card-ph { filter: none; opacity: 1; }
-  .arch-events a { color: #14405c; text-underline-offset: 3px; }
-  @media (max-width: 800px) { .arch-places { padding: 1rem 1.25rem 3rem; } .arch-grid { gap: 2rem; } }
+  .arch-table { border-top: 1px solid rgba(20, 64, 92, 0.35); }
+  .arch-head, .arch-row { display: grid; grid-template-columns: 96px minmax(0, 1fr) 15% 17% 3.5rem; gap: 0 1.25rem; align-items: center; }
+  .arch-head { display: none; }
+  .arch-row { padding: 0.75rem 0; border-bottom: 1px solid rgba(20, 64, 92, 0.14); text-decoration: none !important; color: inherit; }
+  .arch-row > span { display: block; }
+  .arch-th img, .arch-ph { display: block; width: 96px; height: 60px; object-fit: cover; object-position: top; border-radius: 2px; background: #14405c; filter: saturate(0.8); transition: filter 0.3s; }
+  .arch-row:hover .arch-th img { filter: none; }
+  .arch-ph { display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 45%, #1f6694, #14405c); }
+  .arch-ph img { width: auto; height: 62%; filter: none; border-radius: 0; background: none; object-fit: contain; }
+  .arch-shoal { position: relative; background: radial-gradient(circle at 50% 45%, #2a6c96, #1d4f70); }
+  .arch-shoal i { position: absolute; border: 1.2px dashed rgba(239, 231, 216, 0.6); border-radius: 50%; }
+  .arch-shoal i:nth-child(1) { width: 22%; height: 22%; left: 36%; top: 40%; }
+  .arch-shoal i:nth-child(2) { width: 12%; height: 13%; left: 55%; top: 56%; }
+  .arch-shoal i:nth-child(3) { width: 8%; height: 9%; left: 50%; top: 24%; }
+  .arch-name span { display: block; }
+  .arch-t { font-size: 1.4rem; color: #14405c; line-height: 1.2; }
+  .arch-row:hover .arch-t { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+  .arch-d { font-size: 1.02rem; color: #5b6b78; line-height: 1.4; margin-top: 0.1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .arch-where, .arch-kind { font-style: italic; font-size: 1.05rem; color: #5b6b78; line-height: 1.3; }
+  .arch-since { font-size: 1.05rem; color: #5b6b78; text-align: right; }
+  .arch-quiet .arch-th img, .arch-quiet .arch-ph { filter: saturate(0.4); opacity: 0.85; }
+  .arch-quiet .arch-row:hover .arch-th img, .arch-quiet .arch-row:hover .arch-ph { filter: none; opacity: 1; }
+  @media (min-width: 801px) { .arch-head { display: grid; font-style: italic; font-size: 0.98rem; color: #5b6b78; padding: 0 0 0.45rem; } .arch-head span:last-child { text-align: right; } }
+  @media (max-width: 800px) {
+    .arch-row { grid-template-columns: 72px minmax(0, 1fr); gap: 0 0.9rem; align-items: start; padding: 0.8rem 0; }
+    .arch-th img, .arch-ph { width: 72px; height: 54px; }
+    .arch-where { grid-column: 2; font-size: 1rem; margin-top: 0.15rem; }
+    .arch-kind, .arch-since { display: none !important; }
+    .arch-d { white-space: normal; display: -webkit-box !important; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+    .arch-t { font-size: 1.3rem; }
+  }
+  @media (max-width: 800px) { .arch-places { padding: 1rem 1.25rem 3rem; } }
 
   .about-section {
     background: #f5f0e8;
@@ -240,33 +252,36 @@ image: /archipelago/assets/og-map.jpg
 <div class="arch-places-inner">
 <h2>The islands</h2>
 <p class="arch-lede">14 places where this culture is taking root. Each one is an island on the map above.</p>
-<div class="arch-grid">
-<a class="arch-card" href="/archipelago/auroville"><img src="https://screenshotit.app/auroville.org" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Auroville</span><span class="arch-card-m">Tamil Nadu, India · Township / Intentional Community · since 1968</span><span class="arch-card-d">An international township in south India, founded in 1968 as an experiment in human unity, home to around 3,000 people from some 60 countries.</span></a>
-<a class="arch-card" href="/archipelago/brave-earth"><img src="https://screenshotit.app/www.braveearth.com" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Brave Earth</span><span class="arch-card-m">Costa Rica · Healing Community</span><span class="arch-card-d">A healing and regenerative community in Costa Rica.</span></a>
-<a class="arch-card" href="/archipelago/casa-tilo"><img src="https://screenshotit.app/www.eltilo.casa" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Casa Tilo</span><span class="arch-card-m">Spain · Community / Retreat</span><span class="arch-card-d">A community and retreat space in Spain.</span></a>
-<a class="arch-card" href="/archipelago/clear-sky-retreat-center"><img src="https://screenshotit.app/www.clearskycenter.org" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Clear Sky Retreat Center</span><span class="arch-card-m">Canada · Retreat Centre</span><span class="arch-card-d">A meditation and retreat centre in the Canadian Rockies.</span></a>
-<a class="arch-card" href="/archipelago/emerge-lakefront"><img src="https://screenshotit.app/emergelakefront.org" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Emerge Lakefront</span><span class="arch-card-m">Sweden · Community / Gathering Space</span><span class="arch-card-d">A metamodern gathering and community space in Sweden.</span></a>
-<a class="arch-card" href="/archipelago/feytopia"><img src="https://screenshotit.app/feytopia.com" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Feytopia</span><span class="arch-card-m">France · Intentional Community</span><span class="arch-card-d">A creative and intentional community in France.</span></a>
-<a class="arch-card" href="/archipelago/future-thinkers-smart-village"><img src="https://screenshotit.app/futurethinkers.org/village" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Future Thinkers Smart Village</span><span class="arch-card-m">Canada · Intentional Community</span><span class="arch-card-d">An intentional community and smart village in Canada.</span></a>
-<a class="arch-card" href="/archipelago/landwell"><img src="/archipelago/assets/places/landwell.jpg" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Landwell</span><span class="arch-card-m">Marin County, California · Regenerative Demonstration Site</span><span class="arch-card-d">A 22-acre site in an old floodplain valley, run as a place to show regenerative living, cultural renewal and community resilience in practice.</span></a>
-<a class="arch-card" href="/archipelago/life-itself-riverside-hub"><img src="https://screenshotit.app/lifeitself.org/hubs/riverside" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Life Itself Riverside Hub</span><span class="arch-card-m">Bergerac, France · Praxis Hub / Coliving</span><span class="arch-card-d">Life Itself's Riverside Hub in Bergerac, Dordogne, France. A space for conscious coliving, residencies, and practice.</span></a>
-<a class="arch-card" href="/archipelago/liminal-village"><img src="https://screenshotit.app/liminalvillage.com" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Liminal Village</span><span class="arch-card-m">Italy · Regenerative Village</span><span class="arch-card-d">A regenerative village and community in Italy.</span></a>
-<a class="arch-card" href="/archipelago/monastic-academy"><img src="https://screenshotit.app/www.monasticacademy.com" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Monastic Academy</span><span class="arch-card-m">Vermont · Monastery · since 2012</span><span class="arch-card-d">A contemplative training monastery in Vermont.</span></a>
-<a class="arch-card" href="/archipelago/sky-meadow-retreat"><span class="arch-card-ph"><img src="/archipelago/assets/islands/07.webp" alt="" loading="lazy" decoding="async" /></span><span class="arch-card-t">Sky Meadow Retreat</span><span class="arch-card-m">Vermont · Retreat</span><span class="arch-card-d">A retreat space in Vermont.</span></a>
-<a class="arch-card" href="/archipelago/tamera"><img src="https://screenshotit.app/www.tamera.org" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Tamera</span><span class="arch-card-m">Portugal · Intentional Community · since 1995</span><span class="arch-card-d">A peace research village and intentional community in southern Portugal.</span></a>
-<a class="arch-card" href="/archipelago/traditional-dream-factory"><img src="https://screenshotit.app/traditionaldreamfactory.com" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Traditional Dream Factory</span><span class="arch-card-m">Portugal · Community / Residency · since 2014</span><span class="arch-card-d">A community and residency space in Portugal.</span></a>
+<div class="arch-table">
+<div class="arch-head"><span></span><span>Place</span><span>Where</span><span>Kind</span><span>Since</span></div>
+<a class="arch-row" href="/archipelago/auroville"><span class="arch-th"><img src="https://screenshotit.app/auroville.org" alt="" loading="lazy" decoding="async" /></span><span class="arch-name"><span class="arch-t">Auroville</span><span class="arch-d">An international township in south India, founded in 1968 as an experiment in human unity, home to around 3,000 people from some 60 countries.</span></span><span class="arch-where">Tamil Nadu, India</span><span class="arch-kind">Township / Intentional Community</span><span class="arch-since">1968</span></a>
+<a class="arch-row" href="/archipelago/brave-earth"><span class="arch-th"><img src="https://screenshotit.app/www.braveearth.com" alt="" loading="lazy" decoding="async" /></span><span class="arch-name"><span class="arch-t">Brave Earth</span><span class="arch-d">A healing and regenerative community in Costa Rica.</span></span><span class="arch-where">Costa Rica</span><span class="arch-kind">Healing Community</span><span class="arch-since"></span></a>
+<a class="arch-row" href="/archipelago/casa-tilo"><span class="arch-th"><img src="https://screenshotit.app/www.eltilo.casa" alt="" loading="lazy" decoding="async" /></span><span class="arch-name"><span class="arch-t">Casa Tilo</span><span class="arch-d">A community and retreat space in Spain.</span></span><span class="arch-where">Spain</span><span class="arch-kind">Community / Retreat</span><span class="arch-since"></span></a>
+<a class="arch-row" href="/archipelago/clear-sky-retreat-center"><span class="arch-th"><img src="https://screenshotit.app/www.clearskycenter.org" alt="" loading="lazy" decoding="async" /></span><span class="arch-name"><span class="arch-t">Clear Sky Retreat Center</span><span class="arch-d">A meditation and retreat centre in the Canadian Rockies.</span></span><span class="arch-where">Canada</span><span class="arch-kind">Retreat Centre</span><span class="arch-since"></span></a>
+<a class="arch-row" href="/archipelago/emerge-lakefront"><span class="arch-th"><img src="https://screenshotit.app/emergelakefront.org" alt="" loading="lazy" decoding="async" /></span><span class="arch-name"><span class="arch-t">Emerge Lakefront</span><span class="arch-d">A metamodern gathering and community space in Sweden.</span></span><span class="arch-where">Sweden</span><span class="arch-kind">Community / Gathering Space</span><span class="arch-since"></span></a>
+<a class="arch-row" href="/archipelago/feytopia"><span class="arch-th"><img src="https://screenshotit.app/feytopia.com" alt="" loading="lazy" decoding="async" /></span><span class="arch-name"><span class="arch-t">Feytopia</span><span class="arch-d">A creative and intentional community in France.</span></span><span class="arch-where">France</span><span class="arch-kind">Intentional Community</span><span class="arch-since"></span></a>
+<a class="arch-row" href="/archipelago/future-thinkers-smart-village"><span class="arch-th"><img src="https://screenshotit.app/futurethinkers.org/village" alt="" loading="lazy" decoding="async" /></span><span class="arch-name"><span class="arch-t">Future Thinkers Smart Village</span><span class="arch-d">An intentional community and smart village in Canada.</span></span><span class="arch-where">Canada</span><span class="arch-kind">Intentional Community</span><span class="arch-since"></span></a>
+<a class="arch-row" href="/archipelago/landwell"><span class="arch-th"><img src="/archipelago/assets/places/landwell.jpg" alt="" loading="lazy" decoding="async" /></span><span class="arch-name"><span class="arch-t">Landwell</span><span class="arch-d">A 22-acre site in an old floodplain valley, run as a place to show regenerative living, cultural renewal and community resilience in practice.</span></span><span class="arch-where">Marin County, California</span><span class="arch-kind">Regenerative Demonstration Site</span><span class="arch-since"></span></a>
+<a class="arch-row" href="/archipelago/life-itself-riverside-hub"><span class="arch-th"><img src="https://screenshotit.app/lifeitself.org/hubs/riverside" alt="" loading="lazy" decoding="async" /></span><span class="arch-name"><span class="arch-t">Life Itself Riverside Hub</span><span class="arch-d">Life Itself's Riverside Hub in Bergerac, Dordogne, France. A space for conscious coliving, residencies, and practice.</span></span><span class="arch-where">Bergerac, France</span><span class="arch-kind">Praxis Hub / Coliving</span><span class="arch-since"></span></a>
+<a class="arch-row" href="/archipelago/liminal-village"><span class="arch-th"><img src="https://screenshotit.app/liminalvillage.com" alt="" loading="lazy" decoding="async" /></span><span class="arch-name"><span class="arch-t">Liminal Village</span><span class="arch-d">A regenerative village and community in Italy.</span></span><span class="arch-where">Italy</span><span class="arch-kind">Regenerative Village</span><span class="arch-since"></span></a>
+<a class="arch-row" href="/archipelago/monastic-academy"><span class="arch-th"><img src="https://screenshotit.app/www.monasticacademy.com" alt="" loading="lazy" decoding="async" /></span><span class="arch-name"><span class="arch-t">Monastic Academy</span><span class="arch-d">A contemplative training monastery in Vermont.</span></span><span class="arch-where">Vermont</span><span class="arch-kind">Monastery</span><span class="arch-since">2012</span></a>
+<a class="arch-row" href="/archipelago/sky-meadow-retreat"><span class="arch-th"><span class="arch-ph"><img src="/archipelago/assets/islands/07.webp" alt="" loading="lazy" decoding="async" /></span></span><span class="arch-name"><span class="arch-t">Sky Meadow Retreat</span><span class="arch-d">A retreat space in Vermont.</span></span><span class="arch-where">Vermont</span><span class="arch-kind">Retreat</span><span class="arch-since"></span></a>
+<a class="arch-row" href="/archipelago/tamera"><span class="arch-th"><img src="https://screenshotit.app/www.tamera.org" alt="" loading="lazy" decoding="async" /></span><span class="arch-name"><span class="arch-t">Tamera</span><span class="arch-d">A peace research village and intentional community in southern Portugal.</span></span><span class="arch-where">Portugal</span><span class="arch-kind">Intentional Community</span><span class="arch-since">1995</span></a>
+<a class="arch-row" href="/archipelago/traditional-dream-factory"><span class="arch-th"><img src="https://screenshotit.app/traditionaldreamfactory.com" alt="" loading="lazy" decoding="async" /></span><span class="arch-name"><span class="arch-t">Traditional Dream Factory</span><span class="arch-d">A community and residency space in Portugal.</span></span><span class="arch-where">Portugal</span><span class="arch-kind">Community / Residency</span><span class="arch-since">2014</span></a>
 </div>
 <h3>Heard of, not yet vouched for</h3>
 <p class="arch-lede">Places we have been pointed to, but where nobody we know has yet been and can vouch for them. They are not on the map. If you know one, tell us.</p>
-<div class="arch-grid arch-grid-quiet">
-<a class="arch-card" href="/archipelago/the-alembic"><span class="arch-card-ph arch-card-shoal"><i></i><i></i><i></i></span><span class="arch-card-t">The Alembic</span><span class="arch-card-m">California · Community / Gathering Space</span><span class="arch-card-d">A community and gathering space in California.</span></a>
-<a class="arch-card" href="/archipelago/possibility-alliance"><span class="arch-card-ph arch-card-shoal"><i></i><i></i><i></i></span><span class="arch-card-t">Possibility Alliance</span><span class="arch-card-m">Maine · Intentional Community</span><span class="arch-card-d">A radical simplicity community in Maine that has given up petroleum, electricity, and money. The Boston Globe wrote about it in 2019, though that link may now be dead.</span></a>
+<div class="arch-table arch-quiet">
+<div class="arch-head"><span></span><span>Place</span><span>Where</span><span>Kind</span><span>Since</span></div>
+<a class="arch-row" href="/archipelago/the-alembic"><span class="arch-th"><span class="arch-ph arch-shoal"><i></i><i></i><i></i></span></span><span class="arch-name"><span class="arch-t">The Alembic</span><span class="arch-d">A community and gathering space in California.</span></span><span class="arch-where">California</span><span class="arch-kind">Community / Gathering Space</span><span class="arch-since"></span></a>
+<a class="arch-row" href="/archipelago/possibility-alliance"><span class="arch-th"><span class="arch-ph arch-shoal"><i></i><i></i><i></i></span></span><span class="arch-name"><span class="arch-t">Possibility Alliance</span><span class="arch-d">A radical simplicity community in Maine that has given up petroleum, electricity, and money. The Boston Globe wrote about it in 2019, though that link may now be dead.</span></span><span class="arch-where">Maine</span><span class="arch-kind">Intentional Community</span><span class="arch-since"></span></a>
 </div>
 <h3>Gatherings</h3>
 <p class="arch-lede">Events rather than places you can stay year-round, so they are not on the map.</p>
-<div class="arch-grid arch-grid-quiet">
-<a class="arch-card" href="/archipelago/borderland"><img src="https://screenshotit.app/www.theborderland.se" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">Borderland</span><span class="arch-card-m">Sweden · Festival</span><span class="arch-card-d">A participatory, co-created festival in Sweden.</span></a>
-<a class="arch-card" href="/archipelago/realisation-festival"><img src="https://screenshotit.app/realisationfestival.com" alt="" loading="lazy" decoding="async" /><span class="arch-card-t">The Realisation Festival</span><span class="arch-card-m">UK · Festival</span><span class="arch-card-d">A festival in the UK exploring consciousness, practice, and cultural emergence.</span></a>
+<div class="arch-table arch-quiet">
+<div class="arch-head"><span></span><span>Place</span><span>Where</span><span>Kind</span><span>Since</span></div>
+<a class="arch-row" href="/archipelago/borderland"><span class="arch-th"><img src="https://screenshotit.app/www.theborderland.se" alt="" loading="lazy" decoding="async" /></span><span class="arch-name"><span class="arch-t">Borderland</span><span class="arch-d">A participatory, co-created festival in Sweden.</span></span><span class="arch-where">Sweden</span><span class="arch-kind">Festival</span><span class="arch-since"></span></a>
+<a class="arch-row" href="/archipelago/realisation-festival"><span class="arch-th"><img src="https://screenshotit.app/realisationfestival.com" alt="" loading="lazy" decoding="async" /></span><span class="arch-name"><span class="arch-t">The Realisation Festival</span><span class="arch-d">A festival in the UK exploring consciousness, practice, and cultural emergence.</span></span><span class="arch-where">UK</span><span class="arch-kind">Festival</span><span class="arch-since"></span></a>
 </div>
 </div>
 </section>
