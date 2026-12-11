@@ -22,6 +22,8 @@ const archipelagoPlaces = [
 
 // Centres: somewhere with energy but no island on the map yet. Drawn as a dotted shoal.
 const archipelagoCentres = [
+  { title: "Boulder", x: 214, y: 446 },
+  { title: "Toronto", x: 270, y: 284 },
   { title: "Asheville", x: 306, y: 548 },
   { title: "England", x: 676, y: 286 },
   { title: "Stockholm", x: 990, y: 150 },

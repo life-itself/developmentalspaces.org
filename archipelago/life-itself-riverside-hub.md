@@ -22,4 +22,6 @@ image: "https://screenshotit.app/lifeitself.org/hubs/riverside"
 
 Life Itself's Riverside Hub in Bergerac, Dordogne, France. A space for conscious coliving, residencies, and practice.
 
+Riverside opened in 2020. It is one of [Life Itself's hubs](https://lifeitself.org/hubs), which have been running since 2017.
+
 https://www.youtube.com/watch?v=scL2WItX_Qo
