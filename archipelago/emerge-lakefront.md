@@ -6,6 +6,7 @@ country: "Sweden"
 lat: 57.7826
 lng: 14.1618
 type: community / gathering space
+founded: 2024
 rating: 10
 video: ""
 image: "https://screenshotit.app/emergelakefront.org"

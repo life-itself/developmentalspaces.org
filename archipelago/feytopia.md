@@ -6,6 +6,7 @@ country: "France"
 lat: 47.98
 lng: 3.37
 type: intentional community
+founded: 2020
 rating: 6
 video: "https://vimeo.com/497213736"
 image: "https://screenshotit.app/feytopia.com"

@@ -6,6 +6,7 @@ country: "France"
 lat: 44.8524
 lng: 0.4850
 type: praxis hub / coliving
+founded: 2020
 rating: 10
 video: "https://www.youtube.com/watch?v=scL2WItX_Qo"
 image: "https://screenshotit.app/lifeitself.org/hubs/riverside"

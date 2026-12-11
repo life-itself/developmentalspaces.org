@@ -6,6 +6,7 @@ country: "USA"
 lat: 43.7070
 lng: -72.6448
 type: retreat
+founded: 2023
 rating: 10
 video: ""
 image: ""

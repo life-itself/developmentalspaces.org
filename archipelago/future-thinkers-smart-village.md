@@ -6,6 +6,7 @@ country: "Canada"
 lat: 50.2670
 lng: -119.2730
 type: intentional community
+founded: 2023
 rating: 10
 video: "https://www.youtube.com/watch?v=gdvJFzGUs8Q"
 image: "https://screenshotit.app/futurethinkers.org/village"
