@@ -6,7 +6,7 @@ created: 2026-12-16
 
 Lester Levenson (1909–1994) was an American businessman, trained in physics, who said he reached a lasting state of peace in 1952 after three months of working alone on his own feelings. The "releasing" methods now taught as the Sedona Method and the Release Technique come from him. So does the [[lester-levenson-love-technique|love technique]] used in [[jeffery-martin|Jeffery Martin]]'s Finders Course, an online programme of meditation and positive psychology.
 
-He matters here for two reasons: his story is a detailed first-person account of a shift into what Martin calls [[fundamental-wellbeing|Fundamental Wellbeing]], and it describes getting there by working on emotions, mostly by turning them into love. Formal [[meditation]] is not mentioned.
+He matters here for two reasons: his story is a detailed account of a shift into what Martin calls [[fundamental-wellbeing|Fundamental Wellbeing]], and it describes getting there by working on emotions, mostly by turning them into love. Formal [[meditation]] is not mentioned.
 
 ## His story
 
