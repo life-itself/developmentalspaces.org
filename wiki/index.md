@@ -38,6 +38,7 @@ For the polished statements of the ideas, see the [whitepaper](/paper) and the [
 
 - [[assessment-of-transformative-programs]]
 - [[meditation]] · [[beginning-anew]] · [[holotropic-breathwork]] · [[hoffman-process]] · [[deep-democracy-intensive]]
+- [[lester-levenson-love-technique|Lester Levenson Love Technique]] and [[lester-levenson|Lester Levenson]]
 
 **The course:** [[Course overview]] and [[course-readme]] hold the original course outline, session materials and library links (readings in [Zotero](https://www.zotero.org/groups/1488090/life-itself/collections/5D5EP2HJ)). Note: some `Raw N` links in the readme refer to planned notes that were never written.
 
